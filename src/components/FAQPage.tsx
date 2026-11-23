@@ -223,7 +223,7 @@ export const FAQPage: React.FC = () => {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-12 sm:pb-16 text-center space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-semibold tracking-wider text-[#D8B878] uppercase bg-white/10 border border-white/15">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>CLINICAL CLARITY & CONFIDENTIALITY · EST. {settings.foundedYear}</span>
+            <span>CLINICAL CLARITY &amp; CONFIDENTIALITY</span>
           </div>
 
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-heading font-bold text-white tracking-tight max-w-2xl mx-auto leading-tight">
@@ -252,7 +252,7 @@ export const FAQPage: React.FC = () => {
                 <span>Licensed Clinicians</span>
               </div>
               <p className="text-[11px] text-[#D1E2DA] leading-snug">
-                Postgraduate clinical psychologists (Est. 1981).
+                Postgraduate clinical psychologists in Pakistan.
               </p>
             </div>
 

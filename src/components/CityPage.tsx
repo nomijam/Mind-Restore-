@@ -207,7 +207,7 @@ export const CityPage: React.FC<CityPageProps> = ({ city, onBack, onSelectCity }
           <div className="flex flex-wrap items-center gap-2.5">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[#1C433E]/90 text-white border border-white/20 shadow-xs backdrop-blur-xs">
               <MindRestoreEmblem className="w-3.5 h-3.5" />
-              <span>Life Reset Pakistan (Est. 1981)</span>
+              <span>Life Reset Pakistan</span>
             </span>
             <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-medium bg-[#112A27]/85 text-[#D8B878] border border-[#D8B878]/35 shadow-xs backdrop-blur-xs">
               <MapPin className="w-3 h-3 text-[#D8B878]" />
@@ -268,7 +268,7 @@ export const CityPage: React.FC<CityPageProps> = ({ city, onBack, onSelectCity }
           <div className="pt-4 flex flex-wrap items-center gap-3">
             <a
               href={getWhatsAppLink(
-                `Hello Life Reset Pakistan, I would like to book a confidential consultation from ${city.name} (Est. ${settings.foundedYear || 1981}).`
+                `Hello Life Reset Pakistan, I would like to book a confidential consultation from ${city.name}.`
               )}
               target="_blank"
               rel="noopener noreferrer"

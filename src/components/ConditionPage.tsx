@@ -288,7 +288,7 @@ export const ConditionPage: React.FC<ConditionPageProps> = ({
           <div className="pt-4 flex flex-wrap items-center gap-3">
             <a
               href={getWhatsAppLink(
-                `Hello Life Reset Pakistan, I would like to book a confidential consultation for ${condition.title} (Est. ${settings.foundedYear || 1981}).`
+                `Hello Life Reset Pakistan, I would like to book a confidential consultation for ${condition.title}.`
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -530,8 +530,7 @@ export const ConditionPage: React.FC<ConditionPageProps> = ({
               Practicing Specialists for {condition.title}
             </h2>
             <p className="text-sm text-[#526363] mt-1">
-              Our clinical psychologists hold verified postgraduate degrees and decades of combined
-              experience.
+              Our clinical psychologists bring dedicated clinical experience across anxiety, mood, and family care.
             </p>
           </div>
 

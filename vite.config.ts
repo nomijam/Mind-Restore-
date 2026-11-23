@@ -274,6 +274,13 @@ function staticWellKnownPlugin(rootDir: string): Plugin {
       res.end('');
       return;
     }
+    if (pathname === '/timeline' || pathname === '/timeline/') {
+      res.statusCode = 301;
+      res.setHeader('Location', '/about');
+      res.setHeader('Cache-Control', 'public, max-age=31536000');
+      res.end('');
+      return;
+    }
     const entry = staticRoutes[pathname];
     if (!entry) return next();
     const absPath = path.resolve(rootDir, entry.relPath);

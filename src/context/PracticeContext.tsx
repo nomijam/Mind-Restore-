@@ -77,7 +77,7 @@ export const PracticeProvider: React.FC<{ children: React.ReactNode }> = ({ chil
 
   useEffect(() => {
     try {
-      const saved = localStorage.getItem('inst_1981_practice_settings');
+      const saved = localStorage.getItem('lrp_practice_settings');
       if (saved) {
         const parsed = JSON.parse(saved);
         if (!parsed.organizationName || parsed.organizationName !== 'Life Reset Pakistan') {
@@ -92,7 +92,6 @@ export const PracticeProvider: React.FC<{ children: React.ReactNode }> = ({ chil
           parsed.phoneNumber.includes('3143162051') ||
           parsed.phoneNumber.includes('3003162051') ||
           parsed.phoneNumber.includes('3000000000') ||
-          parsed.phoneNumber === '+924235751981' ||
           parsed.phoneNumber === '+923143162051' ||
           parsed.phoneNumber === '+923003162051' ||
           parsed.phoneNumber === '+923000000000'
@@ -102,11 +101,10 @@ export const PracticeProvider: React.FC<{ children: React.ReactNode }> = ({ chil
         }
         if (
           !parsed.whatsappNumber ||
-          parsed.whatsappNumber.includes('1231981') ||
+          parsed.whatsappNumber.startsWith('92300123') ||
           parsed.whatsappNumber.includes('3143162051') ||
           parsed.whatsappNumber.includes('3003162051') ||
           parsed.whatsappNumber.includes('3000000000') ||
-          parsed.whatsappNumber === '923001231981' ||
           parsed.whatsappNumber === '923143162051' ||
           parsed.whatsappNumber === '923003162051' ||
           parsed.whatsappNumber === '923000000000'
@@ -189,7 +187,7 @@ export const PracticeProvider: React.FC<{ children: React.ReactNode }> = ({ chil
       return;
     }
     try {
-      localStorage.setItem('inst_1981_practice_settings', JSON.stringify(settings));
+      localStorage.setItem('lrp_practice_settings', JSON.stringify(settings));
     } catch (e) {
       console.warn('Could not save settings to localStorage', e);
     }
@@ -201,7 +199,7 @@ export const PracticeProvider: React.FC<{ children: React.ReactNode }> = ({ chil
 
   const resetSettings = () => {
     setSettings(DEFAULT_SETTINGS);
-    localStorage.removeItem('inst_1981_practice_settings');
+    localStorage.removeItem('lrp_practice_settings');
   };
 
   const openAppointment = (reason?: string, specialistId?: string, plan?: string) => {
@@ -210,7 +208,7 @@ export const PracticeProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     if (plan) setSelectedPlan(plan);
     else if (reason && reason.includes('Rs.')) setSelectedPlan(reason);
 
-    let message = `Hello Life Reset Pakistan, I would like to book a confidential consultation (Est. ${settings.foundedYear || 1981}).`;
+    let message = 'Hello Life Reset Pakistan, I would like to book a confidential consultation.';
     if (plan) {
       message = `Hello Life Reset Pakistan, I would like to book an appointment for the "${plan}" plan.`;
     } else if (specialistId) {
@@ -333,7 +331,7 @@ export const PracticeProvider: React.FC<{ children: React.ReactNode }> = ({ chil
 
   const getWhatsAppLink = (message?: string) => {
     const defaultMsg =
-      `Hello, I would like to inquire about booking a confidential consultation with ${settings.organizationName} (Est. 1981).`;
+      `Hello, I would like to inquire about booking a confidential consultation with ${settings.organizationName}.`;
     const text = encodeURIComponent(message || defaultMsg);
     return `https://wa.me/${settings.whatsappNumber}?text=${text}`;
   };
@@ -349,7 +347,7 @@ export const PracticeProvider: React.FC<{ children: React.ReactNode }> = ({ chil
       `concern-${sanitizedReason}`,
       typeTag,
       'source-website-appointment-request',
-      'est-1981-intake',
+      'online-intake',
     ];
 
     const submission: AppointmentInquiry = {
@@ -360,9 +358,9 @@ export const PracticeProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     };
 
     try {
-      const existing = JSON.parse(localStorage.getItem('inst_1981_inquiries') || '[]');
+      const existing = JSON.parse(localStorage.getItem('lrp_inquiries') || '[]');
       existing.unshift(submission);
-      localStorage.setItem('inst_1981_inquiries', JSON.stringify(existing.slice(0, 50)));
+      localStorage.setItem('lrp_inquiries', JSON.stringify(existing.slice(0, 50)));
     } catch (e) {
       console.warn('Could not save inquiry locally', e);
     }

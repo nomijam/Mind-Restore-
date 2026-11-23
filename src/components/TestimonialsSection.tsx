@@ -52,7 +52,7 @@ export const TestimonialsSection: React.FC = () => {
 
         <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
           <a
-            href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to begin a confidential consultation (Est. 1981).')}
+            href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to begin a confidential consultation.')}
             target="_blank"
             rel="noopener noreferrer"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 text-xs font-semibold tracking-wider text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs transition-all"

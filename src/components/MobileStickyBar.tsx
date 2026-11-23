@@ -31,7 +31,7 @@ export const MobileStickyBar: React.FC = () => {
 
       {/* 3. BOOK */}
       <a
-        href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to book a confidential consultation (Est. 1981).')}
+        href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to book a confidential consultation.')}
         target="_blank"
         rel="noopener noreferrer"
         className="flex-[1.2] min-h-[48px] h-12 flex items-center justify-center gap-1.5 px-3 text-xs font-semibold text-white bg-[#1C433E] active:bg-[#14322e] rounded-xl shadow-xs transition-colors cursor-pointer"

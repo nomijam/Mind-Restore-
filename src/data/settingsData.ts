@@ -2,8 +2,7 @@ import { PracticeSettings } from '../types';
 
 export const DEFAULT_SETTINGS: PracticeSettings = {
   organizationName: 'Life Reset Pakistan',
-  foundedYear: 1981,
-  heritageTagline: 'Trusted mental-health care since 1981, combining decades of experience with modern psychological support.',
+  heritageTagline: 'Confidential online psychological support combining evidence-informed care with human compassion.',
   phoneDisplay: '+92 326 8791594',
   phoneNumber: '+923268791594',
   whatsappDisplayNumber: '+92 326 8791594',

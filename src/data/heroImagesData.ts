@@ -20,8 +20,8 @@ export const CITY_HERO_IMAGES: Record<string, HeroImageData> = {
     width: 1280,
     height: 714,
     alt: 'Badshahi Mosque and historic Lahore Mughal architecture at twilight with warm lantern reflections in Gulberg and Old City Lahore, Pakistan',
-    landmark: 'Badshahi Mosque & Lahore Heritage Practice (Est. 1981)',
-    description: 'Founded in Lahore in 1981, offering confidential, encrypted tele-mental health and psychological support across Pakistan and worldwide.'
+    landmark: 'Badshahi Mosque & Lahore Online Telehealth',
+    description: 'Offering confidential, encrypted tele-mental health and psychological support across Lahore, Pakistan and worldwide.'
   },
   karachi: {
     id: 'karachi',

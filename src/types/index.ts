@@ -116,12 +116,6 @@ export interface PatientTestimonial {
   yearApprox?: string;
 }
 
-export interface TimelineMilestone {
-  year: string;
-  title: string;
-  description: string;
-  isVerified: boolean;
-}
 
 export interface AppointmentInquiry {
   fullName: string;
@@ -142,7 +136,6 @@ export interface AppointmentInquiry {
 
 export interface PracticeSettings {
   organizationName: string;
-  foundedYear: number;
   heritageTagline: string;
   phoneDisplay: string;
   phoneNumber: string;

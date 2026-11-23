@@ -20,10 +20,10 @@ export const Hero: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
           {/* Left Column: Clear, Calm, Dignified Messaging */}
           <div className="lg:col-span-7 space-y-7 text-left">
-            {/* Eyebrow: LIFE RESET PAKISTAN · ESTABLISHED 1981 */}
+            {/* Eyebrow: LIFE RESET PAKISTAN · ONLINE CLINICAL CARE */}
             <div className="inline-flex items-center gap-2.5 text-xs font-semibold tracking-wider text-[#1C433E] uppercase bg-white px-4 py-2 rounded-full border border-[#1C433E]/15 shadow-2xs">
               <MindRestoreEmblem className="w-4 h-4 text-[#1C433E]" />
-              <span>LIFE RESET PAKISTAN · ESTABLISHED {settings.foundedYear}</span>
+              <span>LIFE RESET PAKISTAN · ONLINE CLINICAL CARE</span>
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse ml-0.5" />
             </div>
 
@@ -40,7 +40,7 @@ export const Hero: React.FC = () => {
             {/* Primary & Secondary Actions */}
             <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
               <a
-                href={getWhatsAppLink(`Hello Life Reset Pakistan, I would like to book a confidential consultation (Est. ${settings.foundedYear || 1981}).`)}
+                href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to book a confidential consultation.')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 text-xs font-semibold tracking-wider text-white bg-[#1C433E] hover:bg-[#153430] active:bg-[#112a27] rounded-xl shadow-xs hover:shadow-md transition-all group"
@@ -74,7 +74,7 @@ export const Hero: React.FC = () => {
                 <div className="flex flex-wrap items-center gap-4 sm:gap-6 text-xs text-[#3E5050] font-medium">
                   <div className="flex items-center gap-1.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#286C6A]" />
-                    <span>Established in {settings.foundedYear}</span>
+                    <span>Evidence-Informed Care</span>
                   </div>
                   <span className="text-[#286C6A]" aria-hidden="true">·</span>
                   <div className="flex items-center gap-1.5">
@@ -146,7 +146,7 @@ export const Hero: React.FC = () => {
                 <div className="flex items-center justify-center gap-1.5 mt-1 w-full">
                   <span className="h-[1px] w-3 bg-[#286C6A]/60" aria-hidden="true" />
                   <span className="text-[9px] font-bold text-[#1C433E] uppercase tracking-wider">
-                    EST. 1981
+                    PAKISTAN &amp; GLOBAL
                   </span>
                   <span className="h-[1px] w-3 bg-[#286C6A]/60" aria-hidden="true" />
                 </div>

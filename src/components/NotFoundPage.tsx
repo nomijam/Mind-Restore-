@@ -61,7 +61,7 @@ export const NotFoundPage: React.FC = () => {
         <div className="pt-6 border-t border-[#1C433E]/10 flex flex-wrap items-center justify-center gap-4 text-xs text-[#526363]">
           <span className="flex items-center gap-1.5">
             <ShieldCheck className="w-4 h-4 text-[#286C6A]" />
-            <span>Established 1981</span>
+            <span>Confidential Clinical Care</span>
           </span>
           <span>·</span>
           <a

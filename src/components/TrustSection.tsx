@@ -12,11 +12,11 @@ export const TrustSection: React.FC = () => {
 
   const cards = [
     {
-      title: `ESTABLISHED ${settings.foundedYear}`,
-      description: 'Decades of experience supporting mental wellbeing across generations of individuals and families.',
+      title: 'EVIDENCE-INFORMED CARE',
+      description: 'Structured psychological support grounded in clinical science and compassionate understanding.',
       icon: Award,
-      actionLabel: 'View Heritage Timeline',
-      onClick: () => scrollTo('#timeline'),
+      actionLabel: 'About Our Practice',
+      onClick: () => scrollTo('#about'),
     },
     {
       title: 'PROFESSIONAL CARE',
@@ -46,13 +46,13 @@ export const TrustSection: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-14 space-y-2">
           <span className="text-xs font-semibold tracking-wider text-[#286C6A] uppercase">
-            Four Decades of Clinical Dedication
+            Dedicated Clinical Care
           </span>
           <h2 className="text-3xl sm:text-4xl font-heading font-bold text-[#243333] tracking-tight">
             Experience You Can Trust. Care You Can Feel.
           </h2>
           <p className="text-base text-[#526363] font-normal max-w-[650px] mx-auto">
-            Our practice was established in {settings.foundedYear} with a focus on ethical care, clinical excellence, and respect for every patient.
+            Our practice focuses on ethical care, clinical excellence, and respect for every patient.
           </p>
         </div>
 

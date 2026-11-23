@@ -31,21 +31,21 @@ export const AboutSection: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-5">
             <span className="text-xs font-semibold tracking-wider text-[#286C6A] uppercase">
-              Our History & Philosophy
+              Our Philosophy &amp; Care
             </span>
             <h2 className="text-3xl sm:text-4xl font-heading font-bold text-[#243333] tracking-tight">
-              More Than Four Decades of Mental Health Experience
+              Dedicated Mental Health Care &amp; Support
             </h2>
             <p className="text-base text-[#526363] leading-[1.7] max-w-[700px] font-normal">
-              Established in {settings.foundedYear}, {settings.organizationName} has built its identity around professional care, human dignity and a commitment to mental wellbeing.
+              {settings.organizationName} has built its identity around professional care, human dignity and a commitment to mental wellbeing.
             </p>
             <p className="text-sm text-[#526363] leading-[1.7] max-w-[700px] font-normal">
-              For generations, our clinicians have worked to demystify psychological care in Pakistan, breaking taboos through quiet, ethical professionalism. Today, our practice bridges traditional outpatient excellence with contemporary tele-mental health, ensuring that anyone seeking support can access qualified psychological care regardless of geographical barriers.
+              Our clinicians work to demystify psychological care in Pakistan, breaking taboos through quiet, ethical professionalism. Our practice brings compassionate, evidence-informed tele-mental health care directly to anyone seeking support, regardless of geographical barriers.
             </p>
             <div className="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-[#243333] font-medium">
               <div className="flex items-center gap-2">
                 <CheckCircle className="w-4 h-4 text-[#286C6A]" />
-                <span>Established in {settings.foundedYear}</span>
+                <span>Culturally Attuned Care</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle className="w-4 h-4 text-[#286C6A]" />
@@ -63,7 +63,7 @@ export const AboutSection: React.FC = () => {
 
             <div className="pt-4 flex flex-wrap gap-3">
               <a
-                href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to book a confidential consultation (Est. 1981).')}
+                href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to book a confidential consultation.')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-5 py-2.5 text-xs font-semibold text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs transition-colors cursor-pointer"
@@ -73,12 +73,12 @@ export const AboutSection: React.FC = () => {
 
               <button
                 onClick={() => {
-                  const el = document.querySelector('#timeline');
+                  const el = document.querySelector('#how-it-works');
                   if (el) el.scrollIntoView({ behavior: 'smooth' });
                 }}
                 className="inline-flex items-center gap-2 px-5 py-2.5 text-xs font-semibold text-[#243333] bg-[#F8F7F2] hover:bg-[#EAF2ED] border border-[#286C6A]/20 rounded-xl transition-colors cursor-pointer"
               >
-                <span>VIEW 1981 TIMELINE</span>
+                <span>HOW CARE WORKS</span>
               </button>
             </div>
           </div>
@@ -93,7 +93,7 @@ export const AboutSection: React.FC = () => {
                   Our Clinical Mission
                 </h3>
                 <span className="text-[10px] uppercase tracking-wider text-[#1C433E] font-bold">
-                  Life Reset Pakistan · Established 1981
+                  Life Reset Pakistan · Clinical Mission
                 </span>
               </div>
             </div>

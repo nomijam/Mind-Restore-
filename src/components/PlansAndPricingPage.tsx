@@ -134,7 +134,7 @@ export const PlansAndPricingPage: React.FC = () => {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-12 sm:pb-16 text-center space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-semibold tracking-wider text-[#D8B878] uppercase bg-white/10 border border-white/15">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>TRANSPARENT MENTAL HEALTH CARE · EST. {settings.foundedYear}</span>
+            <span>TRANSPARENT MENTAL HEALTH CARE</span>
           </div>
 
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-heading font-bold text-white tracking-tight max-w-3xl mx-auto leading-tight">

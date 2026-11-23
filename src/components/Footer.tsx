@@ -55,7 +55,7 @@ export const Footer: React.FC = () => {
           <div className="space-y-3">
             <MindRestoreLogo variant="horizontal" size="lg" lightMode={true} />
             <p className="text-xs text-[#E2ECE7] max-w-lg font-normal leading-relaxed">
-              Four decades of ethical clinical psychology, patient dignity, and evidence-informed psychotherapeutic care for individuals, couples and families.
+              Ethical clinical psychology, patient dignity, and evidence-informed psychotherapeutic care for individuals, couples and families.
             </p>
           </div>
 
@@ -76,16 +76,13 @@ export const Footer: React.FC = () => {
             </h3>
             <ul className="space-y-2 text-[#E2ECE7]">
               <li>
-                <a href="#about" onClick={(e) => handleNavClick(e, '#about')} className="hover:text-white transition-colors">Our History</a>
+                <a href="#about" onClick={(e) => handleNavClick(e, '#about')} className="hover:text-white transition-colors">Our Philosophy</a>
               </li>
               <li>
                 <a href="#about" onClick={(e) => handleNavClick(e, '#about')} className="hover:text-white transition-colors">Our Mission</a>
               </li>
               <li>
-                <a href="/plans-and-pricing" onClick={(e) => handleNavClick(e, '/plans-and-pricing')} className="hover:text-white transition-colors">Plans & Pricing</a>
-              </li>
-              <li>
-                <a href="#timeline" onClick={(e) => handleNavClick(e, '#timeline')} className="hover:text-white transition-colors">1981 Timeline</a>
+                <a href="/plans-and-pricing" onClick={(e) => handleNavClick(e, '/plans-and-pricing')} className="hover:text-white transition-colors">Plans &amp; Pricing</a>
               </li>
               <li>
                 <a href="#contact" onClick={(e) => handleNavClick(e, '#contact')} className="hover:text-white transition-colors">Contact</a>
@@ -300,7 +297,7 @@ export const Footer: React.FC = () => {
               Regional Tele-Health:
             </span>
             <div className="flex flex-wrap gap-x-3 gap-y-1.5 text-[#E2ECE7] text-[11px]">
-              <Link to="/city/lahore" className="hover:text-white transition-colors py-0.5">Lahore (Founded 1981)</Link>
+              <Link to="/city/lahore" className="hover:text-white transition-colors py-0.5">Lahore</Link>
               <span>·</span>
               <Link to="/city/karachi" className="hover:text-white transition-colors py-0.5">Karachi</Link>
               <span>·</span>
@@ -319,7 +316,7 @@ export const Footer: React.FC = () => {
 
         {/* Footer Bottom Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#E2ECE7]">
-          <p>© {new Date().getFullYear()} {settings.organizationName} (Est. {settings.foundedYear}). All rights reserved.</p>
+          <p>© {new Date().getFullYear()} {settings.organizationName}. All rights reserved.</p>
 
           <div className="flex items-center gap-4 flex-wrap">
             <span className="text-[11px]">Strict Outpatient Clinical Standards</span>

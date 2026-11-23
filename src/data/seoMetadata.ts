@@ -25,7 +25,7 @@ export interface RouteSEOMeta {
 
 /**
  * Ensures any dynamic text placed into JSON-LD structured data contains only verified facts
- * (no founding dates, 1981, licences, degrees, practitioner names, reviews, or clinic addresses).
+ * (no founding dates, licences, degrees, practitioner names, reviews, or clinic addresses).
  */
 export function sanitizeSchemaText(text: string): string {
   return text
@@ -40,7 +40,6 @@ export function sanitizeSchemaText(text: string): string {
     .replace(/\bwith\s+(?:certified|qualified)\s+clinical\s+practice\s+registrations\b/gi, 'offering confidential support')
     .replace(/\b(?:registered|qualified)\s+with\s+national\s+psychological\s+associations\b/gi, 'focused on confidential mental wellness support')
     .replace(/\b(?:licensed|certified|registered|accredited)\b/gi, 'dedicated')
-    .replace(/since\s*1981|in\s*1981|\(?Est\.?\s*1981\)?|1981/gi, '')
     .replace(/\s{2,}/g, ' ')
     .replace(/\s+([.,;:])/g, '$1')
     .trim();
@@ -86,12 +85,6 @@ export const HOME_ROUTE_META: Record<string, RouteSEOMeta> = {
     description:
       'See how online counselling works at Life Reset Pakistan: message WhatsApp, match with a specialist, and attend private video, phone, or text sessions.',
     canonicalUrl: `${SITE_URL}/how-it-works`,
-  },
-  timeline: {
-    title: 'Our Care Standards & Journey | Life Reset Pakistan',
-    description:
-      'Explore our care standards, privacy commitment, and structured digital counselling process supporting individuals and families across Pakistan & worldwide.',
-    canonicalUrl: `${SITE_URL}/timeline`,
   },
   tools: {
     title: 'Self-Care & Grounding Tools | Life Reset Pakistan',

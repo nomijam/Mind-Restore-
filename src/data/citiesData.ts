@@ -22,7 +22,7 @@ export const CITIES_DATA: CityInfo[] = [
     id: 'lahore',
     slug: 'lahore',
     name: 'Lahore',
-    badge: 'Clinical Practice Established 1981 · Online Telehealth',
+    badge: 'Dedicated Clinical Care · Online Telehealth',
     headline: 'Online Psychological Counselling & Therapy in Lahore',
     subheadline:
       'Confidential online video and audio psychotherapy for individuals, couples, and families across Lahore and surrounding areas.',
@@ -30,7 +30,7 @@ export const CITIES_DATA: CityInfo[] = [
     directAnswer:
       'Online psychological counselling in Lahore provides private psychotherapy for individuals, couples, and families through encrypted HD video and voice consultations from home. You can choose sessions in Urdu, English, or Punjabi and book via our online intake form or WhatsApp, with payment options including Raast/IBFT bank transfer, JazzCash, EasyPaisa, and Visa or MasterCard.',
     description:
-      'Lahore is where our clinical practice was founded in 1981. For over four decades, Life Reset Pakistan has provided high-trust, ethical psychotherapy in Lahore. Through secure, encrypted digital video and confidential voice consultations from the comfort of your home, our licensed clinical psychologists offer compassionate, evidence-based care.',
+      'Life Reset Pakistan provides high-trust, ethical psychotherapy in Lahore. Through secure, encrypted digital video and confidential voice consultations from the comfort of your home, our licensed clinical psychologists offer compassionate, evidence-based care.',
     localContext:
       'Living in Lahore brings vibrant culture alongside modern lifestyle pressures—traffic strain, competitive academic institutions (LUMS, FC College, King Edward, GCU), extended family expectations, and fast-paced professional demands. Our clinicians understand the unique domestic and social dynamics of Lahori households.',
     sessionFormats: [

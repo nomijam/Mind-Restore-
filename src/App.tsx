@@ -35,9 +35,6 @@ const ServicesSection = React.lazy(() =>
 const HowCareWorks = React.lazy(() =>
   import('./components/HowCareWorks').then((m) => ({ default: m.HowCareWorks }))
 );
-const TimelineSection = React.lazy(() =>
-  import('./components/TimelineSection').then((m) => ({ default: m.TimelineSection }))
-);
 const AboutSection = React.lazy(() =>
   import('./components/AboutSection').then((m) => ({ default: m.AboutSection }))
 );
@@ -150,7 +147,6 @@ const SECTION_LABELS: Record<string, string> = {
   services: 'Services',
   about: 'About',
   'how-it-works': 'How It Works',
-  timeline: 'Care Standards',
   tools: 'Self-Care Tools',
   emergency: 'Emergency Support',
   contact: 'Contact',
@@ -230,7 +226,6 @@ function HomeView({ scrollTo }: HomeViewProps) {
         <ConditionsSection />
         <ServicesSection />
         <HowCareWorks />
-        <TimelineSection />
         <AboutSection />
       </React.Suspense>
 
@@ -317,7 +312,7 @@ function AppContent() {
             <Route path="/services" element={<HomeView scrollTo="services" />} />
             <Route path="/about" element={<HomeView scrollTo="about" />} />
             <Route path="/how-it-works" element={<HomeView scrollTo="how-it-works" />} />
-            <Route path="/timeline" element={<HomeView scrollTo="timeline" />} />
+            <Route path="/timeline" element={<RouteRedirect to="/about" />} />
             <Route path="/resources" element={<BlogPage />} />
 
             {/* Dedicated FAQ Page (Clean URLs, no '#' required) */}

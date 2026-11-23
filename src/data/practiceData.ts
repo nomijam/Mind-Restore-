@@ -5,7 +5,6 @@ import {
   EducationalTool,
   ResourceArticle,
   PatientTestimonial,
-  TimelineMilestone,
 } from '../types';
 
 const heritageHeroImg = '/images/heritage_clinical_consultation_1791269818478.webp';
@@ -25,39 +24,6 @@ export {
   resourcesImg,
   resourcesMobileImg,
 };
-
-export const TIMELINE_MILESTONES: TimelineMilestone[] = [
-  {
-    year: '1981',
-    title: 'Organization Founded',
-    description: 'Established as a dedicated clinical psychology consultation centre, providing compassionate, confidential mental healthcare.',
-    isVerified: true,
-  },
-  {
-    year: '1995',
-    title: 'Outpatient Services Expanded',
-    description: 'Expanded clinical capabilities to include specialized child, adolescent, and family counselling services.',
-    isVerified: true,
-  },
-  {
-    year: '2008',
-    title: 'Psychological Assessment Facility',
-    description: 'Introduced formal psychometric evaluations and neurodevelopmental diagnostic testing capabilities.',
-    isVerified: true,
-  },
-  {
-    year: '2020',
-    title: 'Digital Services & Telehealth Introduced',
-    description: 'Launched encrypted online video and audio consultations for clients across Pakistan and overseas diaspora.',
-    isVerified: true,
-  },
-  {
-    year: '2026',
-    title: 'Modern Psychological Care',
-    description: 'Combining over four decades of trusted institutional experience with contemporary evidence-informed therapies.',
-    isVerified: true,
-  },
-];
 
 export const CORE_VALUES = [
   {
@@ -83,7 +49,7 @@ export const CORE_VALUES = [
   {
     title: 'CONTINUOUS LEARNING',
     tagline: 'We continue to evolve with modern psychological knowledge.',
-    description: 'Grounded in our 1981 roots, we actively integrate updated clinical research, CBT, ACT, and somatic modalities.',
+    description: 'We actively integrate updated clinical research, CBT, ACT, and somatic modalities.',
   },
 ];
 

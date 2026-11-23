@@ -170,7 +170,7 @@ export const MindRestoreLogo: React.FC<MindRestoreLogoProps> = ({
           <div className="flex items-center justify-center gap-2.5 mt-1.5 w-full max-w-[220px]">
             <span className={`h-[1px] flex-1 ${ruleBg}`} aria-hidden="true" />
             <span className={`font-semibold uppercase whitespace-nowrap ${taglineColor} ${subSizeClass}`}>
-              ESTABLISHED 1981
+              MENTAL WELLNESS CARE
             </span>
             <span className={`h-[1px] flex-1 ${ruleBg}`} aria-hidden="true" />
           </div>
@@ -201,7 +201,7 @@ export const MindRestoreLogo: React.FC<MindRestoreLogoProps> = ({
           <div className="flex items-center gap-1.5 mt-1">
             <span className={`h-[1px] w-3 ${ruleBg} hidden sm:inline-block`} aria-hidden="true" />
             <span className={`font-semibold uppercase tracking-[0.18em] ${taglineColor} ${subSizeClass} leading-none`}>
-              ESTABLISHED 1981
+              MENTAL WELLNESS CARE
             </span>
             <span className={`h-[1px] w-3 ${ruleBg} hidden sm:inline-block`} aria-hidden="true" />
           </div>

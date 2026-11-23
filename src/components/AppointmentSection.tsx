@@ -122,7 +122,7 @@ export const AppointmentSection: React.FC<AppointmentSectionProps> = ({ onClose,
               </div>
             </div>
             <a
-              href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to book a confidential consultation (Est. 1981).')}
+              href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to book a confidential consultation.')}
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto min-h-[44px] inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl text-xs font-semibold text-white bg-[#1C433E] hover:bg-[#14322e] transition-colors shadow-2xs whitespace-nowrap"
@@ -185,7 +185,7 @@ export const AppointmentSection: React.FC<AppointmentSectionProps> = ({ onClose,
 
               <div className="mt-8 pt-5 border-t border-[#286C6A]/10 text-left text-xs text-[#526363] space-y-1">
                 <p className="font-semibold text-[#243333]">Intake Record Verified & Stored:</p>
-                <p>Pipeline Status: <span className="font-mono text-[#286C6A]">NEW INQUIRY (EST. 1981)</span></p>
+                <p>Pipeline Status: <span className="font-mono text-[#286C6A]">NEW INQUIRY</span></p>
                 <p className="text-[11px] text-[#286C6A] flex items-center gap-1.5 pt-0.5">
                   <Database className="w-3.5 h-3.5 text-[#286C6A]" />
                   <span>Synced with Supabase Backend (Project: bvjzskzlwcbycmnmhsqf)</span>

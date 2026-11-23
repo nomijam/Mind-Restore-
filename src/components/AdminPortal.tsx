@@ -75,7 +75,6 @@ export const AdminPortal: React.FC = () => {
   // Practice Settings Form State
   const [settingsForm, setSettingsForm] = useState({
     organizationName: settings.organizationName,
-    foundedYear: settings.foundedYear,
     heritageTagline: settings.heritageTagline,
     phoneDisplay: settings.phoneDisplay,
     phoneNumber: settings.phoneNumber,
@@ -117,7 +116,6 @@ export const AdminPortal: React.FC = () => {
   useEffect(() => {
     setSettingsForm({
       organizationName: settings.organizationName,
-      foundedYear: settings.foundedYear,
       heritageTagline: settings.heritageTagline,
       phoneDisplay: settings.phoneDisplay,
       phoneNumber: settings.phoneNumber,
@@ -159,7 +157,7 @@ export const AdminPortal: React.FC = () => {
     // 2. Fetch local backup inquiries
     let localInquiries: AdminBookingRecord[] = [];
     try {
-      const raw = localStorage.getItem('inst_1981_inquiries');
+      const raw = localStorage.getItem('lrp_inquiries');
       if (raw) {
         const parsed = JSON.parse(raw);
         if (Array.isArray(parsed)) {
@@ -293,7 +291,7 @@ export const AdminPortal: React.FC = () => {
 
     // 3. Update localStorage cache if present
     try {
-      const raw = localStorage.getItem('inst_1981_inquiries');
+      const raw = localStorage.getItem('lrp_inquiries');
       if (raw) {
         const parsed = JSON.parse(raw);
         const updated = parsed.map((item: any) =>
@@ -301,7 +299,7 @@ export const AdminPortal: React.FC = () => {
             ? { ...item, status: newStatus }
             : item
         );
-        localStorage.setItem('inst_1981_inquiries', JSON.stringify(updated));
+        localStorage.setItem('lrp_inquiries', JSON.stringify(updated));
       }
     } catch {
       // ignore
@@ -315,13 +313,13 @@ export const AdminPortal: React.FC = () => {
     await deleteAppointmentFromSupabase(bookingId);
 
     try {
-      const raw = localStorage.getItem('inst_1981_inquiries');
+      const raw = localStorage.getItem('lrp_inquiries');
       if (raw) {
         const parsed = JSON.parse(raw);
         const filtered = parsed.filter(
           (item: any) => item.id !== bookingId && `local-${item.timestamp}` !== bookingId
         );
-        localStorage.setItem('inst_1981_inquiries', JSON.stringify(filtered));
+        localStorage.setItem('lrp_inquiries', JSON.stringify(filtered));
       }
     } catch {
       // ignore
@@ -332,7 +330,6 @@ export const AdminPortal: React.FC = () => {
     e.preventDefault();
     updateSettings({
       organizationName: settingsForm.organizationName,
-      foundedYear: Number(settingsForm.foundedYear),
       heritageTagline: settingsForm.heritageTagline,
       phoneDisplay: settingsForm.phoneDisplay,
       phoneNumber: settingsForm.phoneNumber,
@@ -1149,7 +1146,7 @@ export const AdminPortal: React.FC = () => {
                   )}
 
                   <form onSubmit={handleSaveSettings} className="space-y-4">
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div className="grid grid-cols-1 gap-4">
                       <div>
                         <label className="block text-xs font-semibold text-[#243333] mb-1">
                           Organization Name
@@ -1159,20 +1156,6 @@ export const AdminPortal: React.FC = () => {
                           value={settingsForm.organizationName}
                           onChange={(e) =>
                             setSettingsForm({ ...settingsForm, organizationName: e.target.value })
-                          }
-                          className="w-full p-2.5 rounded-xl border border-[#286C6A]/20 text-xs text-[#243333] bg-[#F8F7F2]"
-                        />
-                      </div>
-
-                      <div>
-                        <label className="block text-xs font-semibold text-[#243333] mb-1">
-                          Founded Year
-                        </label>
-                        <input
-                          type="number"
-                          value={settingsForm.foundedYear}
-                          onChange={(e) =>
-                            setSettingsForm({ ...settingsForm, foundedYear: Number(e.target.value) })
                           }
                           className="w-full p-2.5 rounded-xl border border-[#286C6A]/20 text-xs text-[#243333] bg-[#F8F7F2]"
                         />

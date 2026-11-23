@@ -10,19 +10,19 @@ export const HeritageBar: React.FC = () => {
   };
 
   return (
-    <aside aria-label="Heritage Note" className="bg-[#EAF2ED] text-[#243333] border-b border-[#286C6A]/10 text-xs py-2 px-4 transition-all">
+    <aside aria-label="Practice Note" className="bg-[#EAF2ED] text-[#243333] border-b border-[#286C6A]/10 text-xs py-2 px-4 transition-all">
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <div className="flex items-center gap-2 mx-auto sm:mx-0">
           <span className="w-1.5 h-1.5 rounded-full bg-[#286C6A] inline-block" />
           <button
-            onClick={() => scrollTo('#timeline')}
+            onClick={() => scrollTo('#about')}
             className="font-medium text-[12px] sm:text-[13px] tracking-wide text-[#1C433E] hover:underline focus:outline-none"
           >
-            Trusted Mental Health Care Since {settings.foundedYear}
+            Confidential Online Mental Health Care
           </button>
           <span className="hidden sm:inline text-[#1C433E]" aria-hidden="true">·</span>
           <span className="hidden sm:inline text-[#1C433E] text-[12px]">
-            Four Decades of Clinical Experience and Human Compassion
+            Clinical Experience and Human Compassion
           </span>
         </div>
 

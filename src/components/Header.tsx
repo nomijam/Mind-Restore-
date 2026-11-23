@@ -159,13 +159,13 @@ export const Header: React.FC = () => {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
-          {/* Left: Life Reset Pakistan Official Logo (Est. 1981) */}
+          {/* Left: Life Reset Pakistan Official Logo */}
           <div className="flex items-center">
             <Link
               to="/"
               onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
               className="group flex items-center transition-transform hover:opacity-95 py-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1C433E]"
-              aria-label="Life Reset Pakistan Established 1981 - Home"
+              aria-label="Life Reset Pakistan - Home"
             >
               <MindRestoreLogo variant="horizontal" size="md" />
             </Link>
@@ -415,14 +415,14 @@ export const Header: React.FC = () => {
                   style={{ boxShadow: '0 25px 50px -12px rgba(17, 42, 39, 0.65)' }}
                 >
                   <span className="text-[10px] font-bold uppercase tracking-wider text-[#D8B878] block px-2 pb-1.5 border-b border-[#1C433E]">
-                    LIFE RESET PAKISTAN HERITAGE
+                    ABOUT LIFE RESET PAKISTAN
                   </span>
                   <a
                     href="#about"
                     onClick={(e) => handleNavClick(e, '#about')}
                     className="block p-2 rounded-xl hover:bg-[#1C433E] text-xs font-medium text-[#E2ECE7] hover:text-[#D8B878] transition-colors"
                   >
-                    Our History (Est. 1981)
+                    Our Philosophy & Care
                   </a>
                   <a
                     href="#how-it-works"
@@ -432,11 +432,11 @@ export const Header: React.FC = () => {
                     How Care Works
                   </a>
                   <a
-                    href="#timeline"
-                    onClick={(e) => handleNavClick(e, '#timeline')}
+                    href="#services"
+                    onClick={(e) => handleNavClick(e, '#services')}
                     className="block p-2 rounded-xl hover:bg-[#1C433E] text-xs font-medium text-[#E2ECE7] hover:text-[#D8B878] transition-colors"
                   >
-                    Archival Timeline
+                    Clinical Services
                   </a>
                 </div>
               )}
@@ -454,7 +454,7 @@ export const Header: React.FC = () => {
             </a>
 
             <a
-              href={getWhatsAppLink(`Hello Life Reset Pakistan, I would like to book a confidential consultation (Est. ${settings.foundedYear || 1981}).`)}
+              href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to book a confidential consultation.')}
               target="_blank"
               rel="noopener noreferrer"
               className="min-h-[44px] inline-flex items-center gap-2 px-5 py-2.5 text-xs font-semibold tracking-wide text-white bg-[#1C433E] hover:bg-[#153430] rounded-xl shadow-xs hover:shadow-md transition-all whitespace-nowrap active:scale-[0.98]"
@@ -619,7 +619,7 @@ export const Header: React.FC = () => {
               onClick={(e) => handleNavClick(e, '#about')}
               className="text-base font-medium text-[#243333] min-h-[48px] py-3 flex items-center border-b border-[#1C433E]/10 hover:text-[#1C433E]"
             >
-              About Life Reset Pakistan (Est. 1981)
+              About Life Reset Pakistan
             </a>
           </nav>
 
@@ -633,7 +633,7 @@ export const Header: React.FC = () => {
             </a>
 
             <a
-              href={getWhatsAppLink(`Hello Life Reset Pakistan, I would like to book a confidential consultation (Est. ${settings.foundedYear || 1981}).`)}
+              href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to book a confidential consultation.')}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMobileMenuOpen(false)}
