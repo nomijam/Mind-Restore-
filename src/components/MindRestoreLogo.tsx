@@ -6,30 +6,35 @@ interface MindRestoreLogoProps {
   className?: string;
   showTagline?: boolean;
   lightMode?: boolean; // when rendered on dark backgrounds
+  priority?: boolean;
 }
 
 /**
  * Official Life Reset Pakistan Logo Mark
- * Renders the supplied original logo file (/images/logo.png) unmodified.
+ * Renders the supplied original logo file (/images/logo.webp) unmodified.
  */
 export const MindRestoreEmblem: React.FC<{
   className?: string;
   size?: number | string;
   colorTheme?: 'default' | 'light';
+  priority?: boolean;
 }> = ({
   className = 'w-11 h-11',
   size,
   colorTheme = 'default',
+  priority = false,
 }) => {
   const isLight = colorTheme === 'light';
 
   return (
     <img
-      src="/images/logo.png"
+      src="/images/logo.webp"
       alt="Life Reset Pakistan"
-      width={1254}
-      height={1254}
+      width={800}
+      height={800}
       decoding="async"
+      loading={priority ? 'eager' : undefined}
+      fetchPriority={priority ? 'high' : undefined}
       className={`${className} object-contain shrink-0 ${isLight ? 'rounded-md' : ''}`}
       style={size ? { width: size, height: size } : undefined}
     />
@@ -42,6 +47,7 @@ export const MindRestoreLogo: React.FC<MindRestoreLogoProps> = ({
   className = '',
   showTagline = true,
   lightMode = false,
+  priority = false,
 }) => {
   const isLight = lightMode;
   const textColor = isLight ? 'text-white' : 'text-[#1C433E]';
@@ -81,6 +87,7 @@ export const MindRestoreLogo: React.FC<MindRestoreLogoProps> = ({
       <MindRestoreEmblem
         className={`${emblemSizeClass} ${className}`}
         colorTheme={isLight ? 'light' : 'default'}
+        priority={priority}
       />
     );
   }
@@ -93,6 +100,7 @@ export const MindRestoreLogo: React.FC<MindRestoreLogoProps> = ({
           <MindRestoreEmblem
             className={size === 'xl' ? 'w-28 h-28' : size === 'lg' ? 'w-20 h-20' : 'w-14 h-14 sm:w-16 sm:h-16'}
             colorTheme={isLight ? 'light' : 'default'}
+            priority={priority}
           />
         </div>
 
@@ -125,6 +133,7 @@ export const MindRestoreLogo: React.FC<MindRestoreLogoProps> = ({
         <MindRestoreEmblem
           className={emblemSizeClass}
           colorTheme={isLight ? 'light' : 'default'}
+          priority={priority}
         />
       </div>
 

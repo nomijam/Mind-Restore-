@@ -167,7 +167,7 @@ export const Header: React.FC = () => {
               className="group flex items-center transition-transform hover:opacity-95 py-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1C433E]"
               aria-label="Life Reset Pakistan - Home"
             >
-              <MindRestoreLogo variant="horizontal" size="md" />
+              <MindRestoreLogo variant="horizontal" size="md" priority />
             </Link>
           </div>
 

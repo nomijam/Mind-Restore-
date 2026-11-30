@@ -13,7 +13,7 @@ export const VERIFIED_ORGANIZATION = {
   telephone: '+92-326-8791594',
   email: 'care@liferesetpakistan.com',
   description: VERIFIED_ORG_DESCRIPTION,
-  logo: `${SITE_URL}/images/logo.png`,
+  logo: `${SITE_URL}/images/logo.webp`,
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'Eden Lane Villas 2, House Number 479, Pine Avenue Road',
