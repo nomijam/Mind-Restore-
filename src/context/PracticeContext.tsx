@@ -112,6 +112,12 @@ export const PracticeProvider: React.FC<{ children: React.ReactNode }> = ({ chil
           parsed.whatsappDisplayNumber = '+92 326 8791594';
           parsed.whatsappNumber = '923268791594';
         }
+        if (
+          !parsed.inPersonClinicAddress ||
+          parsed.inPersonClinicAddress.toLowerCase().includes('healthcare avenue')
+        ) {
+          parsed.inPersonClinicAddress = DEFAULT_SETTINGS.inPersonClinicAddress;
+        }
         setSettings({ ...DEFAULT_SETTINGS, ...parsed });
       }
     } catch {

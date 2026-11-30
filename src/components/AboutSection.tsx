@@ -101,7 +101,7 @@ export const AboutSection: React.FC = () => {
               "To provide accessible, evidence-informed and compassionate psychological support where every patient is treated with dignity, active listening, and rigorous confidentiality."
             </p>
             <div className="pt-3 border-t border-[#1C433E]/15 text-xs text-[#526363] space-y-1">
-              <p><strong>Clinical Facility:</strong> Gulberg III, Lahore</p>
+              <p><strong>Clinical Facility:</strong> Eden Lane Villas 2, House Number 479, Pine Avenue Road, Lahore, Pakistan</p>
               <p><strong>Digital Practice:</strong> Serving Pakistan and Overseas Clients</p>
               <p><strong>Languages:</strong> Urdu, English, Punjabi</p>
             </div>

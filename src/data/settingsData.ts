@@ -8,7 +8,7 @@ export const DEFAULT_SETTINGS: PracticeSettings = {
   whatsappDisplayNumber: '+92 326 8791594',
   whatsappNumber: '923268791594',
   email: 'care@liferesetpakistan.com',
-  inPersonClinicAddress: '14-A Healthcare Avenue, Gulberg III, Lahore, Pakistan',
+  inPersonClinicAddress: 'Eden Lane Villas 2, House Number 479, Pine Avenue Road, Lahore, Pakistan',
   hoursOfOperation: 'Monday – Saturday: 9:00 AM – 7:30 PM PKT (Digital Appointments Accommodate Overseas Time Zones)',
   feeGuidanceText: 'Fees vary depending on service and professional. Transparent pricing is provided prior to confirming your appointment.',
   standardInitialFeePkr: 4000,

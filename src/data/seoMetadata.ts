@@ -14,6 +14,12 @@ export const VERIFIED_ORGANIZATION = {
   email: 'care@liferesetpakistan.com',
   description: VERIFIED_ORG_DESCRIPTION,
   logo: `${SITE_URL}/favicon.svg`,
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Eden Lane Villas 2, House Number 479, Pine Avenue Road',
+    addressLocality: 'Lahore',
+    addressCountry: 'Pakistan',
+  },
 };
 
 export interface RouteSEOMeta {
@@ -25,7 +31,7 @@ export interface RouteSEOMeta {
 
 /**
  * Ensures any dynamic text placed into JSON-LD structured data contains only verified facts
- * (no founding dates, licences, degrees, practitioner names, reviews, or clinic addresses).
+ * (no founding dates, licences, degrees, practitioner names, or reviews).
  */
 export function sanitizeSchemaText(text: string): string {
   return text
