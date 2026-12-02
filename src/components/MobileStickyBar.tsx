@@ -10,7 +10,7 @@ export const MobileStickyBar: React.FC = () => {
       {/* 1. CALL */}
       <a
         href={getPhoneCallLink()}
-        className="flex-1 min-h-[48px] h-12 flex items-center justify-center gap-1.5 px-3 text-xs font-semibold text-[#1C433E] bg-white border border-[#1C433E]/20 rounded-xl active:bg-neutral-100 transition-colors cursor-pointer"
+        className="flex-1 min-h-[48px] h-12 flex items-center justify-center gap-1.5 px-3 text-xs font-semibold text-[#1C433E] bg-white border border-[#1C433E]/20 rounded-xl active:bg-neutral-100 cursor-pointer"
         aria-label="Call clinic reception"
       >
         <Phone className="w-4 h-4 text-[#1C433E]" />
@@ -22,7 +22,7 @@ export const MobileStickyBar: React.FC = () => {
         href={getWhatsAppLink()}
         target="_blank"
         rel="noopener noreferrer"
-        className="flex-1 min-h-[48px] h-12 flex items-center justify-center gap-1.5 px-3 text-xs font-semibold text-[#1C433E] bg-[#EAF2ED] border border-[#1C433E]/25 rounded-xl active:bg-[#d8e6dc] transition-colors cursor-pointer"
+        className="flex-1 min-h-[48px] h-12 flex items-center justify-center gap-1.5 px-3 text-xs font-semibold text-[#1C433E] bg-[#EAF2ED] border border-[#1C433E]/25 rounded-xl active:bg-[#d8e6dc] cursor-pointer"
         aria-label="Chat with care coordinator on WhatsApp"
       >
         <MessageCircle className="w-4 h-4 text-[#1C433E]" />
@@ -34,7 +34,7 @@ export const MobileStickyBar: React.FC = () => {
         href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to book a confidential consultation.')}
         target="_blank"
         rel="noopener noreferrer"
-        className="flex-[1.2] min-h-[48px] h-12 flex items-center justify-center gap-1.5 px-3 text-xs font-semibold text-white bg-[#1C433E] active:bg-[#14322e] rounded-xl shadow-xs transition-colors cursor-pointer"
+        className="flex-[1.2] min-h-[48px] h-12 flex items-center justify-center gap-1.5 px-3 text-xs font-semibold text-white bg-[#1C433E] active:bg-[#14322e] rounded-xl shadow-xs cursor-pointer"
         aria-label="Book an appointment on WhatsApp"
       >
         <Calendar className="w-4 h-4 text-[#D8B878]" />

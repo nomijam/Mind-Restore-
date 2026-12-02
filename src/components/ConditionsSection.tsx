@@ -100,7 +100,7 @@ export const ConditionsSection: React.FC = () => {
           <div className="flex flex-wrap items-center justify-center gap-2 pt-4">
             <button
               onClick={() => setActiveTab('all')}
-              className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all ${
+              className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-[transform,opacity] ${
                 activeTab === 'all'
                   ? 'bg-[#1C433E] text-white shadow-xs'
                   : 'bg-white text-[#526363] hover:text-[#1C433E] border border-[#286C6A]/10'
@@ -110,7 +110,7 @@ export const ConditionsSection: React.FC = () => {
             </button>
             <button
               onClick={() => setActiveTab('common-concerns')}
-              className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all ${
+              className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-[transform,opacity] ${
                 activeTab === 'common-concerns'
                   ? 'bg-[#1C433E] text-white shadow-xs'
                   : 'bg-white text-[#526363] hover:text-[#1C433E] border border-[#286C6A]/10'
@@ -120,7 +120,7 @@ export const ConditionsSection: React.FC = () => {
             </button>
             <button
               onClick={() => setActiveTab('specialised-care')}
-              className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all ${
+              className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-[transform,opacity] ${
                 activeTab === 'specialised-care'
                   ? 'bg-[#1C433E] text-white shadow-xs'
                   : 'bg-white text-[#526363] hover:text-[#1C433E] border border-[#286C6A]/10'
@@ -136,14 +136,14 @@ export const ConditionsSection: React.FC = () => {
           {filteredConditions.map((cond) => (
             <div
               key={cond.id}
-              className="bg-white rounded-2xl p-6 border border-[#286C6A]/10 shadow-xs hover:border-[#1C433E]/40 hover:shadow-md transition-all duration-200 flex flex-col justify-between group"
+              className="bg-white rounded-2xl p-6 border border-[#286C6A]/10 shadow-xs hover:border-[#1C433E]/40 hover:shadow-md transition-[transform,opacity] duration-200 flex flex-col justify-between group"
             >
               <Link
                 to={`/condition/${cond.slug || cond.id}`}
                 className="space-y-3 block focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1C433E] rounded-xl"
               >
                 <div className="flex items-center justify-between">
-                  <div className="w-11 h-11 rounded-xl bg-[#EAF2ED] flex items-center justify-center group-hover:bg-[#d8e6dc] transition-colors">
+                  <div className="w-11 h-11 rounded-xl bg-[#EAF2ED] flex items-center justify-center group-hover:bg-[#d8e6dc]">
                     {getConditionIcon(cond.iconName)}
                   </div>
                   <span className="text-[10px] font-bold uppercase tracking-wider text-[#1C433E] bg-[#EAF2ED] px-2 py-0.5 rounded-md border border-[#1C433E]/15">
@@ -152,7 +152,7 @@ export const ConditionsSection: React.FC = () => {
                 </div>
 
                 <div>
-                  <h3 className="text-lg font-heading font-bold text-[#1C433E] group-hover:text-[#14322e] transition-colors">
+                  <h3 className="text-lg font-heading font-bold text-[#1C433E] group-hover:text-[#14322e]">
                     {cond.title}
                   </h3>
                   <p className="text-xs text-[#526363] leading-[1.65] font-normal line-clamp-3 mt-1.5">
@@ -165,7 +165,7 @@ export const ConditionsSection: React.FC = () => {
                 <Link
                   to={`/condition/${cond.slug || cond.id}`}
                   aria-label={`Read comprehensive clinical guide on ${cond.title}`}
-                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#1C433E] hover:text-[#122e2a] transition-colors group-hover:underline cursor-pointer"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#1C433E] hover:text-[#122e2a] group-hover:underline cursor-pointer"
                 >
                   <span>READ FULL PAGE</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
@@ -175,7 +175,7 @@ export const ConditionsSection: React.FC = () => {
                   href={getWhatsAppLink(`Hello Life Reset Pakistan, I would like to book a consultation regarding ${cond.title}.`)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-2.5 py-1 text-xs font-semibold text-[#1C433E] bg-[#EAF2ED] hover:bg-[#1C433E] hover:text-white rounded-md transition-colors inline-block"
+                  className="px-2.5 py-1 text-xs font-semibold text-[#1C433E] bg-[#EAF2ED] hover:bg-[#1C433E] hover:text-white rounded-md inline-block"
                 >
                   Book Consult
                 </a>

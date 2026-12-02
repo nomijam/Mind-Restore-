@@ -36,14 +36,14 @@ export const EmergencySection: React.FC = () => {
               <div className="mt-3 flex flex-wrap gap-2">
                 <a
                   href="tel:03117786264"
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#286C6A] text-white rounded-lg font-semibold text-xs hover:bg-[#1f5654] transition-colors"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#286C6A] text-white rounded-lg font-semibold text-xs hover:bg-[#1f5654]"
                 >
                   <Phone className="w-3.5 h-3.5" />
                   <span>Call Umang Helpline</span>
                 </a>
                 <a
                   href="tel:1122"
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-red-700 text-white rounded-lg font-semibold text-xs hover:bg-red-800 transition-colors"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-red-700 text-white rounded-lg font-semibold text-xs hover:bg-red-800"
                 >
                   <Phone className="w-3.5 h-3.5" />
                   <span>Call 1122 Emergency</span>

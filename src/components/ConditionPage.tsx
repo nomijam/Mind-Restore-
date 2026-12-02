@@ -150,7 +150,7 @@ export const ConditionPage: React.FC<ConditionPageProps> = ({
           <div className="flex items-center gap-2 overflow-x-auto py-1">
             <button
               onClick={onBack}
-              className="inline-flex items-center gap-1.5 font-semibold text-[#1C433E] hover:text-[#122e2a] hover:underline transition-colors shrink-0"
+              className="inline-flex items-center gap-1.5 font-semibold text-[#1C433E] hover:text-[#122e2a] hover:underline shrink-0"
             >
               <ArrowLeft className="w-3.5 h-3.5" />
               <span>Back to Home</span>
@@ -170,7 +170,7 @@ export const ConditionPage: React.FC<ConditionPageProps> = ({
             <button
               type="button"
               onClick={onBack}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#1C433E]/10 hover:bg-[#1C433E] text-[#1C433E] hover:text-white font-semibold transition-all text-xs cursor-pointer shadow-2xs"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#1C433E]/10 hover:bg-[#1C433E] text-[#1C433E] hover:text-white font-semibold transition-[transform,opacity] text-xs cursor-pointer shadow-2xs"
               aria-label="Close condition page"
               title="Close and return to home"
             >
@@ -292,7 +292,7 @@ export const ConditionPage: React.FC<ConditionPageProps> = ({
               )}
               target="_blank"
               rel="noopener noreferrer"
-              className="min-h-[48px] inline-flex items-center justify-center gap-2 px-6 py-3.5 text-xs sm:text-sm font-semibold tracking-wide text-[#112A27] bg-[#D8B878] hover:bg-[#e0c489] rounded-xl shadow-md hover:shadow-lg transition-all active:scale-[0.98] cursor-pointer"
+              className="min-h-[48px] inline-flex items-center justify-center gap-2 px-6 py-3.5 text-xs sm:text-sm font-semibold tracking-wide text-[#112A27] bg-[#D8B878] hover:bg-[#e0c489] rounded-xl shadow-md hover:shadow-lg transition-[transform,opacity] active:scale-[0.98] cursor-pointer"
             >
               <Calendar className="w-4 h-4 text-[#112A27]" />
               <span>BOOK A CONFIDENTIAL SESSION</span>
@@ -304,7 +304,7 @@ export const ConditionPage: React.FC<ConditionPageProps> = ({
               )}
               target="_blank"
               rel="noopener noreferrer"
-              className="min-h-[48px] inline-flex items-center justify-center gap-2 px-5 py-3.5 text-xs sm:text-sm font-semibold text-white bg-[#1C433E]/90 hover:bg-[#1C433E] border border-white/20 backdrop-blur-xs rounded-xl shadow-2xs hover:border-white transition-all cursor-pointer"
+              className="min-h-[48px] inline-flex items-center justify-center gap-2 px-5 py-3.5 text-xs sm:text-sm font-semibold text-white bg-[#1C433E]/90 hover:bg-[#1C433E] border border-white/20 backdrop-blur-xs rounded-xl shadow-2xs hover:border-white transition-[transform,opacity] cursor-pointer"
             >
               <MessageCircle className="w-4 h-4 text-[#25D366]" />
               <span>WHATSAPP CONSULTATION</span>
@@ -312,7 +312,7 @@ export const ConditionPage: React.FC<ConditionPageProps> = ({
 
             <a
               href={getPhoneCallLink()}
-              className="min-h-[48px] inline-flex items-center justify-center gap-2 px-4 py-3.5 text-xs sm:text-sm font-semibold text-[#E2ECE7] hover:text-white transition-colors cursor-pointer"
+              className="min-h-[48px] inline-flex items-center justify-center gap-2 px-4 py-3.5 text-xs sm:text-sm font-semibold text-[#E2ECE7] hover:text-white cursor-pointer"
             >
               <Phone className="w-4 h-4 text-[#D8B878]" />
               <span>Call: {settings.phoneDisplay}</span>
@@ -455,7 +455,7 @@ export const ConditionPage: React.FC<ConditionPageProps> = ({
               {condition.therapeuticModalities.map((mod, idx) => (
                 <div
                   key={idx}
-                  className="bg-white p-6 rounded-2xl border border-[#286C6A]/15 hover:border-[#286C6A]/40 transition-colors space-y-2.5"
+                  className="bg-white p-6 rounded-2xl border border-[#286C6A]/15 hover:border-[#286C6A]/40 space-y-2.5"
                 >
                   <div className="flex items-center gap-2 text-[#1C433E]">
                     <Sparkles className="w-4 h-4 text-[#D8B878]" />
@@ -538,7 +538,7 @@ export const ConditionPage: React.FC<ConditionPageProps> = ({
             {displaySpecialists.map((spec) => (
               <div
                 key={spec.id}
-                className="bg-white rounded-2xl p-6 border border-[#286C6A]/10 shadow-xs flex flex-col justify-between space-y-4 group hover:border-[#1C433E]/30 transition-all"
+                className="bg-white rounded-2xl p-6 border border-[#286C6A]/10 shadow-xs flex flex-col justify-between space-y-4 group hover:border-[#1C433E]/30 transition-[transform,opacity]"
               >
                 <div className="flex items-start gap-4">
                   <img
@@ -577,7 +577,7 @@ export const ConditionPage: React.FC<ConditionPageProps> = ({
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-3.5 py-1.5 text-xs font-semibold text-white bg-[#1C433E] hover:bg-[#14322e] rounded-lg transition-colors inline-block"
+                    className="px-3.5 py-1.5 text-xs font-semibold text-white bg-[#1C433E] hover:bg-[#14322e] rounded-lg inline-block"
                   >
                     Book with {spec.name.split(',')[0].split(' ')[1] || spec.name.split(',')[0]}
                   </a>
@@ -603,7 +603,7 @@ export const ConditionPage: React.FC<ConditionPageProps> = ({
               {condition.faqs.map((faq, idx) => (
                 <div
                   key={idx}
-                  className="bg-white rounded-2xl border border-[#286C6A]/10 overflow-hidden transition-colors"
+                  className="bg-white rounded-2xl border border-[#286C6A]/10 overflow-hidden"
                 >
                   <button
                     onClick={() => toggleFaq(idx)}
@@ -662,7 +662,7 @@ export const ConditionPage: React.FC<ConditionPageProps> = ({
               href={getWhatsAppLink(`Hello Life Reset Pakistan, I would like to schedule a session for ${condition.title}.`)}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-7 py-3.5 text-xs sm:text-sm font-semibold tracking-wide text-[#1C433E] bg-[#D8B878] hover:bg-[#e2c78f] rounded-xl shadow-md transition-all active:scale-[0.98] inline-block"
+              className="px-7 py-3.5 text-xs sm:text-sm font-semibold tracking-wide text-[#1C433E] bg-[#D8B878] hover:bg-[#e2c78f] rounded-xl shadow-md transition-[transform,opacity] active:scale-[0.98] inline-block"
             >
               SCHEDULE A SESSION FOR {condition.title.toUpperCase()}
             </a>
@@ -671,7 +671,7 @@ export const ConditionPage: React.FC<ConditionPageProps> = ({
               href={getWhatsAppLink(`Inquiring about consultation for ${condition.title}`)}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-6 py-3.5 text-xs sm:text-sm font-semibold text-white bg-white/10 hover:bg-white/20 border border-white/20 rounded-xl transition-all inline-flex items-center gap-2"
+              className="px-6 py-3.5 text-xs sm:text-sm font-semibold text-white bg-white/10 hover:bg-white/20 border border-white/20 rounded-xl transition-[transform,opacity] inline-flex items-center gap-2"
             >
               <MessageCircle className="w-4 h-4 text-[#25D366]" />
               <span>WhatsApp Reception</span>
@@ -701,7 +701,7 @@ export const ConditionPage: React.FC<ConditionPageProps> = ({
                 onClick={() => {
                   if (window.scrollY > 0) window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
-                className="p-3.5 rounded-xl bg-white border border-[#286C6A]/10 hover:border-[#1C433E] hover:bg-[#EAF2ED] text-left transition-all group block"
+                className="p-3.5 rounded-xl bg-white border border-[#286C6A]/10 hover:border-[#1C433E] hover:bg-[#EAF2ED] text-left transition-[transform,opacity] group block"
               >
                 <span className="text-[10px] font-semibold uppercase tracking-wider text-[#8A5C14] block">
                   {rel.category === 'common-concerns' ? 'Common' : 'Specialised'}
@@ -716,7 +716,7 @@ export const ConditionPage: React.FC<ConditionPageProps> = ({
               onClick={() => {
                 if (window.scrollY > 0) window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
-              className="p-3.5 rounded-xl bg-white border border-[#286C6A]/10 hover:border-[#1C433E] hover:bg-[#EAF2ED] text-left transition-all group block"
+              className="p-3.5 rounded-xl bg-white border border-[#286C6A]/10 hover:border-[#1C433E] hover:bg-[#EAF2ED] text-left transition-[transform,opacity] group block"
             >
               <span className="text-[10px] font-semibold uppercase tracking-wider text-[#8A5C14] block">
                 Fees & Packages

@@ -43,7 +43,7 @@ export const ArticleModal: React.FC = () => {
   return (
     <div
       onClick={closeModal}
-      className="fixed inset-0 z-50 overflow-y-auto bg-black/60 backdrop-blur-xs flex items-center justify-center p-4 sm:p-6 animate-in fade-in duration-200 cursor-pointer"
+      className="fixed inset-0 z-50 overflow-y-auto bg-black/60 backdrop-blur-xs flex items-center justify-center p-4 sm:p-6 duration-200 cursor-pointer"
     >
       <div
         onClick={(e) => e.stopPropagation()}
@@ -64,7 +64,7 @@ export const ArticleModal: React.FC = () => {
           <button
             type="button"
             onClick={closeModal}
-            className="min-w-[44px] min-h-[44px] flex items-center justify-center p-2.5 rounded-full hover:bg-neutral-100 active:bg-neutral-200 text-[#243333] transition-colors focus:outline-none focus:ring-2 focus:ring-[#1C433E] cursor-pointer"
+            className="min-w-[44px] min-h-[44px] flex items-center justify-center p-2.5 rounded-full hover:bg-neutral-100 active:bg-neutral-200 text-[#243333] focus:outline-none focus:ring-2 focus:ring-[#1C433E] cursor-pointer"
             aria-label="Close article modal"
           >
             <X className="w-5 h-5" />
@@ -135,7 +135,7 @@ export const ArticleModal: React.FC = () => {
           </div>
 
           <div className="p-5 rounded-xl bg-[#EAF2ED]/60 border-l-4 border-[#1C433E] text-sm text-[#243333] font-medium leading-[1.68] italic">
-            "{selectedArticle.excerpt}"
+"{selectedArticle.excerpt}"
           </div>
 
           <div className="space-y-4 text-sm text-[#334242] leading-[1.72] font-normal">
@@ -184,7 +184,7 @@ export const ArticleModal: React.FC = () => {
                 closeModal();
                 openAppointment(selectedArticle.title);
               }}
-              className="min-h-[44px] px-5 py-2.5 text-xs font-semibold tracking-wider text-[#1C433E] bg-white hover:bg-neutral-100 rounded-xl whitespace-nowrap shadow-xs transition-colors cursor-pointer"
+              className="min-h-[44px] px-5 py-2.5 text-xs font-semibold tracking-wider text-[#1C433E] bg-white hover:bg-neutral-100 rounded-xl whitespace-nowrap shadow-xs cursor-pointer"
             >
               CONSULT WITH A SPECIALIST
             </button>

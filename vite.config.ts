@@ -30,6 +30,7 @@ function collectAboveFoldClassTokens(rootDir: string): Set<string> {
     'src/components/Hero.tsx',
     'src/components/TrustSection.tsx',
     'src/components/MobileStickyBar.tsx',
+    'src/components/WhatsAppFloatingButton.tsx',
     'src/components/MindRestoreLogo.tsx',
   ];
 
@@ -669,10 +670,10 @@ export default defineConfig(() => {
       rollupOptions: {
         output: {
           manualChunks(id) {
-            if (id.includes('node_modules/react') || id.includes('node_modules/scheduler')) {
+            if (/[\\/]node_modules[\\/](react|react-dom|scheduler)[\\/]/.test(id)) {
               return 'vendor-react';
             }
-            if (id.includes('node_modules/lucide-react')) {
+            if (/[\\/]node_modules[\\/]lucide-react[\\/]/.test(id)) {
               return 'vendor-icons';
             }
             if (id.includes('src/data/conditionsData') || id.includes('src/data/citiesData')) {

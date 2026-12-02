@@ -133,7 +133,7 @@ export const CityPage: React.FC<CityPageProps> = ({ city, onBack, onSelectCity }
           <div className="flex items-center gap-2 overflow-x-auto py-1">
             <button
               onClick={onBack}
-              className="inline-flex items-center gap-1.5 font-semibold text-[#1C433E] hover:text-[#122e2a] hover:underline transition-colors shrink-0"
+              className="inline-flex items-center gap-1.5 font-semibold text-[#1C433E] hover:text-[#122e2a] hover:underline shrink-0"
             >
               <ArrowLeft className="w-3.5 h-3.5" />
               <span>Back to Home</span>
@@ -151,7 +151,7 @@ export const CityPage: React.FC<CityPageProps> = ({ city, onBack, onSelectCity }
             <button
               type="button"
               onClick={onBack}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#1C433E]/10 hover:bg-[#1C433E] text-[#1C433E] hover:text-white font-semibold transition-all text-xs cursor-pointer shadow-2xs"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#1C433E]/10 hover:bg-[#1C433E] text-[#1C433E] hover:text-white font-semibold transition-[transform,opacity] text-xs cursor-pointer shadow-2xs"
               aria-label="Close city page"
               title="Close and return to home"
             >
@@ -272,7 +272,7 @@ export const CityPage: React.FC<CityPageProps> = ({ city, onBack, onSelectCity }
               )}
               target="_blank"
               rel="noopener noreferrer"
-              className="min-h-[48px] inline-flex items-center justify-center gap-2 px-6 py-3.5 text-xs sm:text-sm font-semibold tracking-wide text-[#112A27] bg-[#D8B878] hover:bg-[#e0c489] rounded-xl shadow-md hover:shadow-lg transition-all active:scale-[0.98] cursor-pointer"
+              className="min-h-[48px] inline-flex items-center justify-center gap-2 px-6 py-3.5 text-xs sm:text-sm font-semibold tracking-wide text-[#112A27] bg-[#D8B878] hover:bg-[#e0c489] rounded-xl shadow-md hover:shadow-lg transition-[transform,opacity] active:scale-[0.98] cursor-pointer"
             >
               <Calendar className="w-4 h-4 text-[#112A27]" />
               <span>BOOK APPOINTMENT FOR {city.name.toUpperCase()}</span>
@@ -284,7 +284,7 @@ export const CityPage: React.FC<CityPageProps> = ({ city, onBack, onSelectCity }
               )}
               target="_blank"
               rel="noopener noreferrer"
-              className="min-h-[48px] inline-flex items-center justify-center gap-2 px-5 py-3.5 text-xs sm:text-sm font-semibold text-white bg-[#1C433E]/90 hover:bg-[#1C433E] border border-white/20 backdrop-blur-xs rounded-xl shadow-2xs hover:border-white transition-all cursor-pointer"
+              className="min-h-[48px] inline-flex items-center justify-center gap-2 px-5 py-3.5 text-xs sm:text-sm font-semibold text-white bg-[#1C433E]/90 hover:bg-[#1C433E] border border-white/20 backdrop-blur-xs rounded-xl shadow-2xs hover:border-white transition-[transform,opacity] cursor-pointer"
             >
               <MessageCircle className="w-4 h-4 text-[#25D366]" />
               <span>WHATSAPP RECEPTION</span>
@@ -292,7 +292,7 @@ export const CityPage: React.FC<CityPageProps> = ({ city, onBack, onSelectCity }
 
             <a
               href={getPhoneCallLink()}
-              className="min-h-[48px] inline-flex items-center justify-center gap-2 px-4 py-3.5 text-xs sm:text-sm font-semibold text-[#E2ECE7] hover:text-white transition-colors cursor-pointer"
+              className="min-h-[48px] inline-flex items-center justify-center gap-2 px-4 py-3.5 text-xs sm:text-sm font-semibold text-[#E2ECE7] hover:text-white cursor-pointer"
             >
               <Phone className="w-4 h-4 text-[#D8B878]" />
               <span>Call: {settings.phoneDisplay}</span>
@@ -406,7 +406,7 @@ export const CityPage: React.FC<CityPageProps> = ({ city, onBack, onSelectCity }
                     href={getWhatsAppLink(`Hello Life Reset Pakistan, I would like to book a consultation with ${spec.name} from ${city.name}.`)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-2.5 py-1 text-xs font-semibold text-white bg-[#1C433E] hover:bg-[#14322e] rounded-lg transition-colors inline-block"
+                    className="px-2.5 py-1 text-xs font-semibold text-white bg-[#1C433E] hover:bg-[#14322e] rounded-lg inline-block"
                   >
                     Book Consult
                   </a>
@@ -461,7 +461,7 @@ export const CityPage: React.FC<CityPageProps> = ({ city, onBack, onSelectCity }
               onClick={() => {
                 if (window.scrollY > 0) window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
-              className="p-3 rounded-xl bg-white border border-[#1C433E]/10 hover:border-[#1C433E] hover:bg-[#EAF2ED] text-left transition-colors block"
+              className="p-3 rounded-xl bg-white border border-[#1C433E]/10 hover:border-[#1C433E] hover:bg-[#EAF2ED] text-left block"
             >
               <span className="text-xs font-bold text-[#1C433E] block">Plans & Pricing</span>
               <span className="text-[10px] text-[#526363] block truncate">
@@ -473,7 +473,7 @@ export const CityPage: React.FC<CityPageProps> = ({ city, onBack, onSelectCity }
               onClick={() => {
                 if (window.scrollY > 0) window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
-              className="p-3 rounded-xl bg-white border border-[#1C433E]/10 hover:border-[#1C433E] hover:bg-[#EAF2ED] text-left transition-colors block"
+              className="p-3 rounded-xl bg-white border border-[#1C433E]/10 hover:border-[#1C433E] hover:bg-[#EAF2ED] text-left block"
             >
               <span className="text-xs font-bold text-[#1C433E] block">Anxiety Counselling</span>
               <span className="text-[10px] text-[#526363] block truncate">
@@ -485,7 +485,7 @@ export const CityPage: React.FC<CityPageProps> = ({ city, onBack, onSelectCity }
               onClick={() => {
                 if (window.scrollY > 0) window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
-              className="p-3 rounded-xl bg-white border border-[#1C433E]/10 hover:border-[#1C433E] hover:bg-[#EAF2ED] text-left transition-colors block"
+              className="p-3 rounded-xl bg-white border border-[#1C433E]/10 hover:border-[#1C433E] hover:bg-[#EAF2ED] text-left block"
             >
               <span className="text-xs font-bold text-[#1C433E] block">
                 Depression Counselling
@@ -507,7 +507,7 @@ export const CityPage: React.FC<CityPageProps> = ({ city, onBack, onSelectCity }
               <button
                 key={oc.id}
                 onClick={() => onSelectCity(oc.slug)}
-                className="p-3 rounded-xl bg-white border border-[#1C433E]/10 hover:border-[#1C433E] hover:bg-[#EAF2ED] text-left transition-colors"
+                className="p-3 rounded-xl bg-white border border-[#1C433E]/10 hover:border-[#1C433E] hover:bg-[#EAF2ED] text-left"
               >
                 <span className="text-xs font-bold text-[#1C433E] block">{oc.name}</span>
                 <span className="text-[10px] text-[#526363] block truncate">{oc.serviceType}</span>

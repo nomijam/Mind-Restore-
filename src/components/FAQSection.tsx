@@ -35,11 +35,11 @@ export const FAQSection: React.FC = () => {
             return (
               <div
                 key={faq.question}
-                className="bg-[#F8F7F2] rounded-xl border border-[#286C6A]/10 overflow-hidden shadow-2xs transition-all"
+                className="bg-[#F8F7F2] rounded-xl border border-[#286C6A]/10 overflow-hidden shadow-2xs transition-[transform,opacity]"
               >
                 <button
                   onClick={() => toggleIndex(index)}
-                  className="w-full px-6 py-4.5 text-left flex items-center justify-between gap-4 hover:bg-[#EAF2ED]/50 transition-colors focus:outline-none"
+                  className="w-full px-6 py-4.5 text-left flex items-center justify-between gap-4 hover:bg-[#EAF2ED]/50 focus:outline-none"
                   aria-expanded={isOpen}
                 >
                   <span className="font-heading font-semibold text-base text-[#243333]">
@@ -53,7 +53,7 @@ export const FAQSection: React.FC = () => {
                 </button>
 
                 {isOpen && (
-                  <div className="px-6 pb-5 pt-1 text-xs sm:text-sm text-[#526363] leading-[1.7] border-t border-[#286C6A]/10 animate-in fade-in duration-150 font-normal">
+                  <div className="px-6 pb-5 pt-1 text-xs sm:text-sm text-[#526363] leading-[1.7] border-t border-[#286C6A]/10 duration-150 font-normal">
                     {faq.answer}
                   </div>
                 )}
@@ -70,7 +70,7 @@ export const FAQSection: React.FC = () => {
               navigate('/faq');
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white border border-[#286C6A]/20 hover:border-[#1C433E] hover:bg-[#EAF2ED]/50 text-xs sm:text-sm font-semibold text-[#1C433E] transition-all cursor-pointer shadow-2xs"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white border border-[#286C6A]/20 hover:border-[#1C433E] hover:bg-[#EAF2ED]/50 text-xs sm:text-sm font-semibold text-[#1C433E] transition-[transform,opacity] cursor-pointer shadow-2xs"
           >
             <HelpCircle className="w-4 h-4 text-[#8A5C14]" />
             <span>VIEW COMPLETE FAQ DIRECTORY & SEARCH</span>
@@ -92,7 +92,7 @@ export const FAQSection: React.FC = () => {
           <div className="flex items-center gap-2">
             <a
               href={getPhoneCallLink()}
-              className="inline-flex items-center gap-1.5 px-4 py-2.5 text-xs font-semibold text-[#243333] bg-white border border-[#286C6A]/20 hover:border-[#286C6A] rounded-lg transition-colors whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 text-xs font-semibold text-[#243333] bg-white border border-[#286C6A]/20 hover:border-[#286C6A] rounded-lg whitespace-nowrap"
             >
               <Phone className="w-3.5 h-3.5 text-[#286C6A]" />
               <span>Call Reception</span>
@@ -102,7 +102,7 @@ export const FAQSection: React.FC = () => {
               href={getWhatsAppLink('Hello, I have a question regarding your psychological services.')}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-4 py-2.5 text-xs font-semibold text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-lg transition-colors whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 text-xs font-semibold text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-lg whitespace-nowrap"
             >
               <MessageCircle className="w-3.5 h-3.5 text-[#D8B878]" />
               <span>WhatsApp</span>

@@ -63,10 +63,10 @@ export const TrustSection: React.FC = () => {
             return (
               <div
                 key={card.title}
-                className="bg-white rounded-2xl p-7 border border-[#286C6A]/10 shadow-xs hover:border-[#286C6A]/30 transition-all text-left flex flex-col justify-between group"
+                className="bg-white rounded-2xl p-7 border border-[#286C6A]/10 shadow-xs hover:border-[#286C6A]/30 transition-[transform,opacity] text-left flex flex-col justify-between group"
               >
                 <div>
-                  <div className="w-11 h-11 rounded-xl bg-[#EAF2ED] text-[#286C6A] flex items-center justify-center mb-5 group-hover:bg-[#d8e6dc] transition-colors">
+                  <div className="w-11 h-11 rounded-xl bg-[#EAF2ED] text-[#286C6A] flex items-center justify-center mb-5 group-hover:bg-[#d8e6dc]">
                     <Icon className="w-5 h-5 stroke-[2.2]" />
                   </div>
 
@@ -82,7 +82,7 @@ export const TrustSection: React.FC = () => {
                 <div className="pt-3 border-t border-[#286C6A]/10">
                   <button
                     onClick={card.onClick}
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#286C6A] hover:text-[#1f5654] transition-colors focus:outline-none"
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#286C6A] hover:text-[#1f5654] focus:outline-none"
                   >
                     <span>{card.actionLabel}</span>
                     <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />

@@ -1,8 +1,42 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/inter-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Roboto"), local("Segoe UI"), local("Helvetica Neue"), local("Arial");
+  size-adjust: 107%;
+  ascent-override: 90.49%;
+  descent-override: 22.56%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("/fonts/manrope-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Manrope Fallback";
+  src: local("Roboto"), local("Segoe UI"), local("Helvetica Neue"), local("Arial");
+  size-adjust: 108%;
+  ascent-override: 98.7%;
+  descent-override: 27.78%;
+  line-gap-override: 0%;
+}
+
 @theme {
-  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
-  --font-heading: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", "Inter Fallback", system-ui, -apple-system, sans-serif;
+  --font-heading: "Manrope", "Manrope Fallback", system-ui, -apple-system, sans-serif;
   --font-urdu: "Noto Nastaliq Urdu", Arial, sans-serif;
 
   /* Healthcare Color System */

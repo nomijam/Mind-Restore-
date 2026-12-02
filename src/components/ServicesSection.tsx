@@ -71,7 +71,7 @@ export const ServicesSection: React.FC = () => {
               href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to request a confidential appointment.')}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-2.5 text-xs font-semibold text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-lg shadow-xs transition-all"
+              className="inline-flex items-center gap-2 px-5 py-2.5 text-xs font-semibold text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-lg shadow-xs transition-[transform,opacity]"
             >
               <span>REQUEST APPOINTMENT</span>
               <ArrowRight className="w-3.5 h-3.5 text-[#D8B878]" />
@@ -84,11 +84,11 @@ export const ServicesSection: React.FC = () => {
           {SERVICES.map((srv, index) => (
             <div
               key={srv.id}
-              className="bg-[#F8F7F2] rounded-2xl p-7 border border-[#286C6A]/10 hover:border-[#286C6A]/40 hover:bg-white shadow-xs transition-all duration-200 flex flex-col justify-between group"
+              className="bg-[#F8F7F2] rounded-2xl p-7 border border-[#286C6A]/10 hover:border-[#286C6A]/40 hover:bg-white shadow-xs transition-[transform,opacity] duration-200 flex flex-col justify-between group"
             >
               <div>
                 <div className="flex items-center justify-between mb-4">
-                  <div className="w-11 h-11 rounded-xl bg-white border border-[#286C6A]/10 flex items-center justify-center group-hover:bg-[#EAF2ED] transition-colors">
+                  <div className="w-11 h-11 rounded-xl bg-white border border-[#286C6A]/10 flex items-center justify-center group-hover:bg-[#EAF2ED]">
                     {getServiceIcon(srv.iconName)}
                   </div>
                   <span className="text-xs font-heading text-[#286C6A] font-bold">
@@ -96,7 +96,7 @@ export const ServicesSection: React.FC = () => {
                   </span>
                 </div>
 
-                <h3 className="text-lg font-heading font-bold text-[#243333] group-hover:text-[#286C6A] transition-colors mb-2">
+                <h3 className="text-lg font-heading font-bold text-[#243333] group-hover:text-[#286C6A] mb-2">
                   {srv.title}
                 </h3>
 
@@ -114,7 +114,7 @@ export const ServicesSection: React.FC = () => {
               <div className="pt-3 border-t border-[#286C6A]/10 flex items-center justify-between">
                 <button
                   onClick={() => openServiceDetail(srv.id)}
-                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#286C6A] hover:text-[#1f5654] transition-colors"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#286C6A] hover:text-[#1f5654]"
                 >
                   <span>Learn more about this service</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />

@@ -30,7 +30,7 @@ export const TestimonialsSection: React.FC = () => {
               <div>
                 <Quote className="w-5 h-5 text-[#286C6A] mb-4" />
                 <p className="text-xs text-[#243333] leading-[1.7] italic mb-6 font-normal">
-                  "{t.reflection}"
+"{t.reflection}"
                 </p>
               </div>
 
@@ -55,7 +55,7 @@ export const TestimonialsSection: React.FC = () => {
             href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to begin a confidential consultation.')}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 text-xs font-semibold tracking-wider text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs transition-all"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 text-xs font-semibold tracking-wider text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs transition-[transform,opacity]"
           >
             <Calendar className="w-4 h-4 text-[#D8B878]" />
             <span>BEGIN YOUR CONFIDENTIAL CONSULTATION</span>
@@ -66,7 +66,7 @@ export const TestimonialsSection: React.FC = () => {
               const el = document.querySelector('#contact');
               if (el) el.scrollIntoView({ behavior: 'smooth' });
             }}
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 text-xs font-semibold tracking-wider text-[#243333] bg-white border border-[#286C6A]/20 hover:border-[#286C6A] hover:bg-[#EAF2ED] rounded-xl transition-all"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 text-xs font-semibold tracking-wider text-[#243333] bg-white border border-[#286C6A]/20 hover:border-[#286C6A] hover:bg-[#EAF2ED] rounded-xl transition-[transform,opacity]"
           >
             <span>SPEAK WITH INTAKE TEAM</span>
           </button>

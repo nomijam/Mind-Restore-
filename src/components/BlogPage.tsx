@@ -108,7 +108,7 @@ export const BlogPage: React.FC = () => {
           <button
             type="button"
             onClick={handleBackToHome}
-            className="min-h-[44px] inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-[#D1E2DA] hover:text-white transition-colors cursor-pointer group"
+            className="min-h-[44px] inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-[#D1E2DA] hover:text-white cursor-pointer group"
           >
             <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
             <span>Return to Homepage</span>
@@ -157,7 +157,7 @@ export const BlogPage: React.FC = () => {
                 key={cat}
                 type="button"
                 onClick={() => setSelectedCategory(cat)}
-                className={`px-3.5 py-2 text-xs font-medium rounded-xl transition-all cursor-pointer ${
+                className={`px-3.5 py-2 text-xs font-medium rounded-xl transition-[transform,opacity] cursor-pointer ${
                   selectedCategory === cat
                     ? 'bg-[#1C433E] text-white shadow-2xs font-semibold'
                     : 'bg-[#F8F7F2] text-[#334646] hover:bg-[#EAF2ED]'
@@ -185,7 +185,7 @@ export const BlogPage: React.FC = () => {
         {selectedCategory === 'All' && !searchQuery && featuredArticle && (
           <div
             onClick={() => handleSelectArticle(featuredArticle.slug)}
-            className="bg-white rounded-3xl overflow-hidden border border-[#286C6A]/20 shadow-xs hover:border-[#1C433E] hover:shadow-md transition-all cursor-pointer grid grid-cols-1 lg:grid-cols-12 group"
+            className="bg-white rounded-3xl overflow-hidden border border-[#286C6A]/20 shadow-xs hover:border-[#1C433E] hover:shadow-md transition-[transform,opacity] cursor-pointer grid grid-cols-1 lg:grid-cols-12 group"
           >
             <div className="lg:col-span-5 relative aspect-[16/10] lg:aspect-auto bg-[#EAF2ED] overflow-hidden min-h-[260px]">
               <img
@@ -218,7 +218,7 @@ export const BlogPage: React.FC = () => {
                   </span>
                 </div>
 
-                <h2 className="text-xl sm:text-2xl lg:text-3xl font-heading font-bold text-[#1C433E] group-hover:text-[#286C6A] transition-colors leading-tight">
+                <h2 className="text-xl sm:text-2xl lg:text-3xl font-heading font-bold text-[#1C433E] group-hover:text-[#286C6A] leading-tight">
                   {featuredArticle.title}
                 </h2>
 
@@ -264,7 +264,7 @@ export const BlogPage: React.FC = () => {
               <BookOpen className="w-8 h-8 text-[#526363] mx-auto opacity-60" />
               <h3 className="text-base font-bold text-[#1C433E]">No articles found</h3>
               <p className="text-xs text-[#526363] max-w-sm mx-auto">
-                No articles matched "{searchQuery}". Try selecting another category or resetting your search.
+                No articles matched"{searchQuery}". Try selecting another category or resetting your search.
               </p>
               <button
                 type="button"
@@ -272,7 +272,7 @@ export const BlogPage: React.FC = () => {
                   setSearchQuery('');
                   setSelectedCategory('All');
                 }}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#1C433E] text-white text-xs font-semibold hover:bg-[#286C6A] transition-colors cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#1C433E] text-white text-xs font-semibold hover:bg-[#286C6A] cursor-pointer"
               >
                 <span>Reset Filters</span>
               </button>
@@ -283,7 +283,7 @@ export const BlogPage: React.FC = () => {
                 <article
                   key={art.id}
                   onClick={() => handleSelectArticle(art.slug)}
-                  className="bg-white rounded-3xl overflow-hidden border border-[#286C6A]/15 shadow-2xs hover:border-[#1C433E] hover:shadow-md transition-all flex flex-col justify-between group cursor-pointer"
+                  className="bg-white rounded-3xl overflow-hidden border border-[#286C6A]/15 shadow-2xs hover:border-[#1C433E] hover:shadow-md transition-[transform,opacity] flex flex-col justify-between group cursor-pointer"
                 >
                   <div>
                     <div className="relative aspect-[16/10] bg-[#EAF2ED] overflow-hidden">
@@ -317,7 +317,7 @@ export const BlogPage: React.FC = () => {
                         </span>
                       </div>
 
-                      <h3 className="text-base sm:text-lg font-heading font-bold text-[#243333] group-hover:text-[#1C433E] transition-colors leading-snug">
+                      <h3 className="text-base sm:text-lg font-heading font-bold text-[#243333] group-hover:text-[#1C433E] leading-snug">
                         {art.title}
                       </h3>
 
@@ -369,7 +369,7 @@ export const BlogPage: React.FC = () => {
             href={getWhatsAppLink('Hello Life Reset Pakistan, I was reading your articles and would like to schedule an appointment with a psychologist.')}
             target="_blank"
             rel="noopener noreferrer"
-            className="min-h-[48px] inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold text-xs sm:text-sm tracking-wide shadow-md transition-all active:scale-[0.99] shrink-0 cursor-pointer"
+            className="min-h-[48px] inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold text-xs sm:text-sm tracking-wide shadow-md transition-[transform,opacity] active:scale-[0.99] shrink-0 cursor-pointer"
           >
             <MessageSquare className="w-4 h-4" />
             <span>DISCUSS ON WHATSAPP</span>

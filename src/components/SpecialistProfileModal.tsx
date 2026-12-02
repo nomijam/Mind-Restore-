@@ -12,7 +12,7 @@ export const SpecialistProfileModal: React.FC = () => {
   return (
     <div
       onClick={closeModal}
-      className="fixed inset-0 z-50 overflow-y-auto bg-black/60 backdrop-blur-xs flex items-center justify-center p-4 sm:p-6 animate-in fade-in duration-200 cursor-pointer"
+      className="fixed inset-0 z-50 overflow-y-auto bg-black/60 backdrop-blur-xs flex items-center justify-center p-4 sm:p-6 duration-200 cursor-pointer"
     >
       <div
         onClick={(e) => e.stopPropagation()}
@@ -31,7 +31,7 @@ export const SpecialistProfileModal: React.FC = () => {
           <button
             type="button"
             onClick={closeModal}
-            className="p-2 rounded-full hover:bg-neutral-100 active:bg-neutral-200 text-[#243333] transition-colors focus:outline-none focus:ring-2 focus:ring-[#1C433E] cursor-pointer"
+            className="p-2 rounded-full hover:bg-neutral-100 active:bg-neutral-200 text-[#243333] focus:outline-none focus:ring-2 focus:ring-[#1C433E] cursor-pointer"
             aria-label="Close specialist profile"
           >
             <X className="w-5 h-5" />
@@ -84,7 +84,7 @@ export const SpecialistProfileModal: React.FC = () => {
                     closeModal();
                     openAppointment(undefined, selectedSpecialist.id);
                   }}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 text-xs font-semibold tracking-wider text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs transition-all"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 text-xs font-semibold tracking-wider text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs transition-[transform,opacity]"
                 >
                   <Calendar className="w-4 h-4 text-[#D8B878]" />
                   <span>BOOK APPOINTMENT</span>
@@ -92,7 +92,7 @@ export const SpecialistProfileModal: React.FC = () => {
 
                 <a
                   href={getPhoneCallLink()}
-                  className="inline-flex items-center gap-1.5 px-4 py-2.5 text-xs font-semibold text-[#243333] bg-[#F8F7F2] hover:bg-[#EAF2ED] border border-[#286C6A]/20 rounded-xl transition-all"
+                  className="inline-flex items-center gap-1.5 px-4 py-2.5 text-xs font-semibold text-[#243333] bg-[#F8F7F2] hover:bg-[#EAF2ED] border border-[#286C6A]/20 rounded-xl transition-[transform,opacity]"
                 >
                   <Phone className="w-4 h-4 text-[#286C6A]" />
                   <span>CONTACT US</span>

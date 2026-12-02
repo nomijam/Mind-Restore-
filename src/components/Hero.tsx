@@ -22,9 +22,9 @@ export const Hero: React.FC = () => {
           <div className="lg:col-span-7 space-y-7 text-left">
             {/* Eyebrow: LIFE RESET PAKISTAN · ONLINE CLINICAL CARE */}
             <div className="inline-flex items-center gap-2.5 text-xs font-semibold tracking-wider text-[#1C433E] uppercase bg-white px-4 py-2 rounded-full border border-[#1C433E]/15 shadow-2xs">
-              <MindRestoreEmblem className="w-4 h-4 text-[#1C433E]" />
+              <MindRestoreEmblem className="w-4 h-4 text-[#1C433E]" sizes="16px" />
               <span>LIFE RESET PAKISTAN · ONLINE CLINICAL CARE</span>
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse ml-0.5" />
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse will-change-[opacity] ml-0.5" />
             </div>
 
             {/* H1: Trusted Mental Health Care, With Experience That Spans Generations */}
@@ -43,7 +43,7 @@ export const Hero: React.FC = () => {
                 href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to book a confidential consultation.')}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 text-xs font-semibold tracking-wider text-white bg-[#1C433E] hover:bg-[#153430] active:bg-[#112a27] rounded-xl shadow-xs hover:shadow-md transition-all group"
+                className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 text-xs font-semibold tracking-wider text-white bg-[#1C433E] hover:bg-[#153430] active:bg-[#112a27] rounded-xl shadow-xs hover:shadow-md transition-[transform,opacity] group"
               >
                 <Calendar className="w-4 h-4 text-[#D8B878]" />
                 <span>BOOK AN APPOINTMENT</span>
@@ -52,13 +52,13 @@ export const Hero: React.FC = () => {
 
               <button
                 onClick={handleExploreClick}
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-xs font-semibold tracking-wider text-[#1C433E] bg-white border border-[#1C433E]/20 hover:border-[#1C433E] hover:bg-[#EAF2ED] rounded-xl transition-all shadow-2xs"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-xs font-semibold tracking-wider text-[#1C433E] bg-white border border-[#1C433E]/20 hover:border-[#1C433E] hover:bg-[#EAF2ED] rounded-xl transition-[transform,opacity] shadow-2xs"
               >
                 <span>EXPLORE OUR SERVICES</span>
               </button>
             </div>
 
-            {/* Microcopy: "Not sure where to start? Explore our services →" */}
+            {/* Microcopy:"Not sure where to start? Explore our services →" */}
             <div className="pt-1 text-xs text-[#526363] flex items-center gap-1.5">
               <span>Not sure where to start?</span>
               <button
@@ -97,11 +97,11 @@ export const Hero: React.FC = () => {
                   <picture className="block w-full aspect-16/10 sm:aspect-auto">
                     <source
                       media="(max-width: 640px)"
-                      srcSet="/images/heritage_clinical_consultation_mobile.webp 640w"
+                      srcSet="/images/heritage_clinical_consultation_mobile.webp 448w"
                       sizes="(max-width: 1023px) 100vw, 42vw"
                       type="image/webp"
-                      width={640}
-                      height={357}
+                      width={448}
+                      height={250}
                     />
                     <source
                       media="(min-width: 641px)"
@@ -113,7 +113,7 @@ export const Hero: React.FC = () => {
                     />
                     <img
                       src="/images/heritage_clinical_consultation_1791269818478.webp"
-                      srcSet="/images/heritage_clinical_consultation_mobile.webp 640w, /images/heritage_clinical_consultation_1791269818478.webp 1280w"
+                      srcSet="/images/heritage_clinical_consultation_mobile.webp 448w, /images/heritage_clinical_consultation_1791269818478.webp 1280w"
                       sizes="(max-width: 1023px) 100vw, 42vw"
                       alt="A qualified clinical psychologist in a calm, respectful consultation with a patient at Life Reset Pakistan"
                       referrerPolicy="no-referrer"

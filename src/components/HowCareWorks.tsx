@@ -54,7 +54,7 @@ export const HowCareWorks: React.FC = () => {
             return (
               <div
                 key={step.stepNumber}
-                className="bg-[#F8F7F2] rounded-2xl p-7 border border-[#286C6A]/10 shadow-xs hover:border-[#286C6A]/30 transition-all flex flex-col justify-between"
+                className="bg-[#F8F7F2] rounded-2xl p-7 border border-[#286C6A]/10 shadow-xs hover:border-[#286C6A]/30 transition-[transform,opacity] flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between mb-5">
@@ -91,7 +91,7 @@ export const HowCareWorks: React.FC = () => {
             href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to take the first step and book a confidential consultation.')}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-7 py-3.5 text-xs font-semibold tracking-wider text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs transition-all"
+            className="inline-flex items-center gap-2 px-7 py-3.5 text-xs font-semibold tracking-wider text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs transition-[transform,opacity]"
           >
             <span>TAKE THE FIRST STEP</span>
             <ArrowRight className="w-4 h-4 text-[#D8B878]" />

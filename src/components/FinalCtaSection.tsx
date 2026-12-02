@@ -33,7 +33,7 @@ export const FinalCtaSection: React.FC = () => {
             href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to book a confidential consultation.')}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 text-xs font-semibold tracking-wider text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs hover:shadow transition-all"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 text-xs font-semibold tracking-wider text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs hover:shadow transition-[transform,opacity]"
           >
             <Calendar className="w-4 h-4 text-[#D8B878]" />
             <span>BOOK AN APPOINTMENT</span>
@@ -41,7 +41,7 @@ export const FinalCtaSection: React.FC = () => {
 
           <button
             onClick={handleContactClick}
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-xs font-semibold tracking-wider text-[#243333] bg-white border border-[#243333]/15 hover:border-[#286C6A] rounded-xl transition-all"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-xs font-semibold tracking-wider text-[#243333] bg-white border border-[#243333]/15 hover:border-[#286C6A] rounded-xl transition-[transform,opacity]"
           >
             <span>CONTACT OUR TEAM</span>
           </button>

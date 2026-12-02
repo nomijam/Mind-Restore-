@@ -43,7 +43,7 @@ export const ResourcesSection: React.FC = () => {
               <button
                 key={cat}
                 onClick={() => setSelectedCategory(cat)}
-                className={`px-3 py-1.5 text-xs font-medium rounded-lg transition-colors ${
+                className={`px-3 py-1.5 text-xs font-medium rounded-lg ${
                   selectedCategory === cat
                     ? 'bg-[#286C6A] text-white shadow-2xs'
                     : 'bg-[#F8F7F2] text-[#243333] hover:bg-[#EAF2ED]'
@@ -64,7 +64,7 @@ export const ResourcesSection: React.FC = () => {
                 navigate(`/blog/${art.slug}`);
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
-              className="bg-[#F8F7F2] rounded-2xl overflow-hidden border border-[#286C6A]/10 shadow-xs hover:border-[#1C433E] hover:shadow-md transition-all flex flex-col justify-between group cursor-pointer"
+              className="bg-[#F8F7F2] rounded-2xl overflow-hidden border border-[#286C6A]/10 shadow-xs hover:border-[#1C433E] hover:shadow-md transition-[transform,opacity] flex flex-col justify-between group cursor-pointer"
             >
               <div>
                 <div className="relative aspect-[16/10] bg-[#EAF2ED] overflow-hidden">
@@ -96,7 +96,7 @@ export const ResourcesSection: React.FC = () => {
                     <span>{art.readTime}</span>
                   </div>
 
-                  <h3 className="text-base font-heading font-bold text-[#243333] group-hover:text-[#1C433E] transition-colors mb-2.5 leading-snug">
+                  <h3 className="text-base font-heading font-bold text-[#243333] group-hover:text-[#1C433E] mb-2.5 leading-snug">
                     {art.title}
                   </h3>
 
@@ -114,7 +114,7 @@ export const ResourcesSection: React.FC = () => {
                     navigate(`/blog/${art.slug}`);
                     window.scrollTo({ top: 0, behavior: 'smooth' });
                   }}
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1C433E] hover:text-[#286C6A] transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1C433E] hover:text-[#286C6A] cursor-pointer"
                 >
                   <span>Read Article</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
@@ -132,7 +132,7 @@ export const ResourcesSection: React.FC = () => {
               navigate('/blog');
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
-            className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-[#1C433E] hover:bg-[#286C6A] text-white text-xs sm:text-sm font-semibold tracking-wide shadow-xs transition-all cursor-pointer active:scale-[0.99]"
+            className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-[#1C433E] hover:bg-[#286C6A] text-white text-xs sm:text-sm font-semibold tracking-wide shadow-xs transition-[transform,opacity] cursor-pointer active:scale-[0.99]"
           >
             <BookOpen className="w-4 h-4 text-[#D8B878]" />
             <span>EXPLORE ALL BLOG & PSYCHOEDUCATIONAL ARTICLES</span>

@@ -1,3 +1,4 @@
+import { startTransition } from 'react';
 import { createRoot, hydrateRoot } from 'react-dom/client';
 import { BrowserRouter } from './lib/router';
 import App from './App.tsx';
@@ -23,7 +24,9 @@ const app = (
 );
 
 if (prerenderedPath && normalizePath(prerenderedPath) === currentPath && rootEl.hasChildNodes()) {
-  hydrateRoot(rootEl, app);
+  startTransition(() => {
+    hydrateRoot(rootEl, app);
+  });
 } else {
   createRoot(rootEl).render(app);
 }

@@ -198,7 +198,7 @@ export const FAQPage: React.FC = () => {
           <button
             type="button"
             onClick={handleBackToHome}
-            className="min-h-[44px] inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-[#D1E2DA] hover:text-white transition-colors cursor-pointer group"
+            className="min-h-[44px] inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-[#D1E2DA] hover:text-white cursor-pointer group"
           >
             <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
             <span>Return to Homepage</span>
@@ -292,7 +292,7 @@ export const FAQPage: React.FC = () => {
                 key={cat}
                 type="button"
                 onClick={() => setSelectedCategory(cat)}
-                className={`min-h-[44px] px-3.5 py-2 text-xs font-medium rounded-xl transition-all cursor-pointer ${
+                className={`min-h-[44px] px-3.5 py-2 text-xs font-medium rounded-xl transition-[transform,opacity] cursor-pointer ${
                   selectedCategory === cat
                     ? 'bg-[#1C433E] text-white shadow-2xs font-semibold'
                     : 'bg-[#F8F7F2] text-[#243333] hover:bg-[#EAF2ED]'
@@ -323,7 +323,7 @@ export const FAQPage: React.FC = () => {
               <HelpCircle className="w-8 h-8 text-[#243333] mx-auto opacity-60" />
               <h3 className="text-base font-bold text-[#1C433E]">No questions found</h3>
               <p className="text-xs text-[#243333] max-w-sm mx-auto">
-                No questions matched "{searchQuery}". Try selecting another category or resetting your search.
+                No questions matched"{searchQuery}". Try selecting another category or resetting your search.
               </p>
               <button
                 type="button"
@@ -331,7 +331,7 @@ export const FAQPage: React.FC = () => {
                   setSearchQuery('');
                   setSelectedCategory('All');
                 }}
-                className="min-h-[44px] inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#1C433E] text-white text-xs font-semibold hover:bg-[#286C6A] transition-colors cursor-pointer"
+                className="min-h-[44px] inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#1C433E] text-white text-xs font-semibold hover:bg-[#286C6A] cursor-pointer"
               >
                 <span>Reset Filters</span>
               </button>
@@ -342,12 +342,12 @@ export const FAQPage: React.FC = () => {
               return (
                 <div
                   key={faq.question}
-                  className="bg-white rounded-2xl border border-[#286C6A]/15 overflow-hidden shadow-2xs transition-all hover:border-[#1C433E]/40"
+                  className="bg-white rounded-2xl border border-[#286C6A]/15 overflow-hidden shadow-2xs transition-[transform,opacity] hover:border-[#1C433E]/40"
                 >
                   <button
                     type="button"
                     onClick={() => toggleAccordion(index)}
-                    className="w-full min-h-[48px] px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-[#EAF2ED]/30 transition-colors focus:outline-none cursor-pointer"
+                    className="w-full min-h-[48px] px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-[#EAF2ED]/30 focus:outline-none cursor-pointer"
                     aria-expanded={isOpen}
                   >
                     <div className="space-y-1">
@@ -367,7 +367,7 @@ export const FAQPage: React.FC = () => {
                   </button>
 
                   {isOpen && (
-                    <div className="px-6 pb-6 pt-2 text-xs sm:text-sm text-[#243333] leading-relaxed border-t border-[#286C6A]/10 animate-in fade-in duration-150 font-normal">
+                    <div className="px-6 pb-6 pt-2 text-xs sm:text-sm text-[#243333] leading-relaxed border-t border-[#286C6A]/10 duration-150 font-normal">
                       {faq.answer}
                     </div>
                   )}
@@ -397,7 +397,7 @@ export const FAQPage: React.FC = () => {
               href={coordinatorWhatsAppUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="min-h-[48px] inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold text-xs sm:text-sm tracking-wide shadow-md transition-all active:scale-[0.99] cursor-pointer"
+              className="min-h-[48px] inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold text-xs sm:text-sm tracking-wide shadow-md transition-[transform,opacity] active:scale-[0.99] cursor-pointer"
             >
               <MessageSquare className="w-4 h-4" />
               <span>ASK ON WHATSAPP</span>
@@ -405,7 +405,7 @@ export const FAQPage: React.FC = () => {
 
             <a
               href={getPhoneCallLink()}
-              className="min-h-[48px] inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-xs sm:text-sm border border-white/20 transition-all cursor-pointer"
+              className="min-h-[48px] inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-xs sm:text-sm border border-white/20 transition-[transform,opacity] cursor-pointer"
             >
               <Phone className="w-4 h-4" />
               <span>Call Reception</span>
@@ -421,7 +421,7 @@ export const FAQPage: React.FC = () => {
               navigate('/plans-and-pricing');
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
-            className="p-4 rounded-xl hover:bg-[#EAF2ED]/50 transition-colors text-left space-y-1 cursor-pointer group"
+            className="p-4 rounded-xl hover:bg-[#EAF2ED]/50 text-left space-y-1 cursor-pointer group"
           >
             <span className="text-xs font-bold text-[#1C433E] group-hover:text-[#286C6A] block">
               Plans & Pricing →
@@ -437,7 +437,7 @@ export const FAQPage: React.FC = () => {
               navigate('/blog');
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
-            className="p-4 rounded-xl hover:bg-[#EAF2ED]/50 transition-colors text-left space-y-1 cursor-pointer group"
+            className="p-4 rounded-xl hover:bg-[#EAF2ED]/50 text-left space-y-1 cursor-pointer group"
           >
             <span className="text-xs font-bold text-[#1C433E] group-hover:text-[#286C6A] block">
               Mental Health Blog →
@@ -453,7 +453,7 @@ export const FAQPage: React.FC = () => {
               navigate('/services');
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
-            className="p-4 rounded-xl hover:bg-[#EAF2ED]/50 transition-colors text-left space-y-1 cursor-pointer group"
+            className="p-4 rounded-xl hover:bg-[#EAF2ED]/50 text-left space-y-1 cursor-pointer group"
           >
             <span className="text-xs font-bold text-[#1C433E] group-hover:text-[#286C6A] block">
               Clinical Services →

@@ -53,13 +53,13 @@ export const ArticlePage: React.FC = () => {
   };
 
   const whatsappConsultationUrl = getWhatsAppLink(
-    `Hello Life Reset Pakistan, I read the article "${article.title}" and would like to schedule a consultation with a psychologist.`
+    `Hello Life Reset Pakistan, I read the article"${article.title}" and would like to schedule a consultation with a psychologist.`
   );
 
   const canonicalUrl = `${SITE_URL}/blog/${article.slug}`;
 
   const whatsappShareUrl = `https://wa.me/?text=${encodeURIComponent(
-    `Check out this mental health article: "${article.title}" - ${canonicalUrl}`
+    `Check out this mental health article:"${article.title}" - ${canonicalUrl}`
   )}`;
 
   const relatedArticles = ARTICLES.filter((a) => a.id !== article.id).slice(0, 3);
@@ -131,7 +131,7 @@ export const ArticlePage: React.FC = () => {
             onClick={() => {
               if (window.scrollY > 0) window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
-            className="font-semibold text-[#1C433E] underline decoration-[#286C6A]/50 hover:text-[#286C6A] transition-colors"
+            className="font-semibold text-[#1C433E] underline decoration-[#286C6A]/50 hover:text-[#286C6A]"
           >
             {linkMatch[1]}
           </Link>
@@ -186,7 +186,7 @@ export const ArticlePage: React.FC = () => {
           <button
             type="button"
             onClick={handleBackToBlog}
-            className="min-h-[44px] inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-[#D1E2DA] hover:text-white transition-colors cursor-pointer group"
+            className="min-h-[44px] inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-[#D1E2DA] hover:text-white cursor-pointer group"
           >
             <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
             <span>Back to All Articles</span>
@@ -382,7 +382,7 @@ export const ArticlePage: React.FC = () => {
               href={whatsappShareUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#25D366] text-white text-xs font-semibold hover:bg-[#20bd5a] transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#25D366] text-white text-xs font-semibold hover:bg-[#20bd5a] cursor-pointer"
             >
               <MessageSquare className="w-3.5 h-3.5" />
               <span>Share on WhatsApp</span>
@@ -391,7 +391,7 @@ export const ArticlePage: React.FC = () => {
             <button
               type="button"
               onClick={handleShare}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#F8F7F2] border border-[#286C6A]/15 text-xs font-semibold text-[#1C433E] hover:bg-[#EAF2ED] transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#F8F7F2] border border-[#286C6A]/15 text-xs font-semibold text-[#1C433E] hover:bg-[#EAF2ED] cursor-pointer"
             >
               {copied ? (
                 <>
@@ -443,7 +443,7 @@ export const ArticlePage: React.FC = () => {
               href={whatsappConsultationUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="min-h-[48px] inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold text-xs sm:text-sm tracking-wide shadow-md transition-all active:scale-[0.99] cursor-pointer"
+              className="min-h-[48px] inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold text-xs sm:text-sm tracking-wide shadow-md transition-[transform,opacity] active:scale-[0.99] cursor-pointer"
             >
               <MessageSquare className="w-4 h-4" />
               <span>DISCUSS THIS ON WHATSAPP</span>
@@ -455,7 +455,7 @@ export const ArticlePage: React.FC = () => {
                 navigate('/plans-and-pricing');
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
-              className="min-h-[48px] inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-xs sm:text-sm border border-white/20 transition-all cursor-pointer"
+              className="min-h-[48px] inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-xs sm:text-sm border border-white/20 transition-[transform,opacity] cursor-pointer"
             >
               <span>View Counselling Plans & Fees</span>
             </button>
@@ -486,13 +486,13 @@ export const ArticlePage: React.FC = () => {
                   navigate(`/blog/${rel.slug}`);
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
-                className="bg-white p-5 rounded-2xl border border-[#286C6A]/15 hover:border-[#1C433E] hover:shadow-sm transition-all cursor-pointer flex flex-col justify-between group"
+                className="bg-white p-5 rounded-2xl border border-[#286C6A]/15 hover:border-[#1C433E] hover:shadow-sm transition-[transform,opacity] cursor-pointer flex flex-col justify-between group"
               >
                 <div className="space-y-2">
                   <span className="text-[10px] font-bold text-[#8A5C14] uppercase tracking-wider">
                     {rel.category}
                   </span>
-                  <h3 className="text-sm font-heading font-bold text-[#243333] group-hover:text-[#1C433E] transition-colors leading-snug line-clamp-2">
+                  <h3 className="text-sm font-heading font-bold text-[#243333] group-hover:text-[#1C433E] leading-snug line-clamp-2">
                     {rel.title}
                   </h3>
                   <p className="text-xs text-[#526363] line-clamp-2 leading-relaxed">

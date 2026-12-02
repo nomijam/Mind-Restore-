@@ -66,7 +66,7 @@ export const AboutSection: React.FC = () => {
                 href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to book a confidential consultation.')}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2.5 text-xs font-semibold text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs transition-colors cursor-pointer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 text-xs font-semibold text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs cursor-pointer"
               >
                 <span>BOOK CONFIDENTIAL CONSULTATION</span>
               </a>
@@ -76,7 +76,7 @@ export const AboutSection: React.FC = () => {
                   const el = document.querySelector('#how-it-works');
                   if (el) el.scrollIntoView({ behavior: 'smooth' });
                 }}
-                className="inline-flex items-center gap-2 px-5 py-2.5 text-xs font-semibold text-[#243333] bg-[#F8F7F2] hover:bg-[#EAF2ED] border border-[#286C6A]/20 rounded-xl transition-colors cursor-pointer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 text-xs font-semibold text-[#243333] bg-[#F8F7F2] hover:bg-[#EAF2ED] border border-[#286C6A]/20 rounded-xl cursor-pointer"
               >
                 <span>HOW CARE WORKS</span>
               </button>
@@ -98,7 +98,7 @@ export const AboutSection: React.FC = () => {
               </div>
             </div>
             <p className="text-sm text-[#243333] leading-[1.7] font-normal">
-              "To provide accessible, evidence-informed and compassionate psychological support where every patient is treated with dignity, active listening, and rigorous confidentiality."
+"To provide accessible, evidence-informed and compassionate psychological support where every patient is treated with dignity, active listening, and rigorous confidentiality."
             </p>
             <div className="pt-3 border-t border-[#1C433E]/15 text-xs text-[#526363] space-y-1">
               <p><strong>Clinical Facility:</strong> Eden Lane Villas 2, House Number 479, Pine Avenue Road, Lahore, Pakistan</p>
@@ -111,7 +111,7 @@ export const AboutSection: React.FC = () => {
                   const el = document.querySelector('#services');
                   if (el) el.scrollIntoView({ behavior: 'smooth' });
                 }}
-                className="w-full min-h-[44px] py-2.5 px-4 text-xs font-semibold text-[#1C433E] bg-white hover:bg-neutral-50 border border-[#1C433E]/20 rounded-xl transition-all shadow-2xs cursor-pointer flex items-center justify-center"
+                className="w-full min-h-[44px] py-2.5 px-4 text-xs font-semibold text-[#1C433E] bg-white hover:bg-neutral-50 border border-[#1C433E]/20 rounded-xl transition-[transform,opacity] shadow-2xs cursor-pointer flex items-center justify-center"
               >
                 EXPLORE ALL CLINICAL SERVICES
               </button>

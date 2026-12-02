@@ -27,7 +27,7 @@ export const SpecialistsSection: React.FC = () => {
           {SPECIALISTS.map((spec) => (
             <div
               key={spec.id}
-              className="bg-white rounded-2xl overflow-hidden border border-[#286C6A]/10 shadow-xs hover:shadow-sm hover:border-[#286C6A]/30 transition-all flex flex-col justify-between group"
+              className="bg-white rounded-2xl overflow-hidden border border-[#286C6A]/10 shadow-xs hover:shadow-sm hover:border-[#286C6A]/30 transition-[transform,opacity] flex flex-col justify-between group"
             >
               {/* Photo */}
               <div
@@ -61,7 +61,7 @@ export const SpecialistsSection: React.FC = () => {
                   onClick={() => openSpecialistProfile(spec.id)}
                   className="cursor-pointer"
                 >
-                  <h3 className="text-xl font-heading font-bold text-[#243333] group-hover:text-[#286C6A] transition-colors">
+                  <h3 className="text-xl font-heading font-bold text-[#243333] group-hover:text-[#286C6A]">
                     {spec.name}
                   </h3>
                   <p className="text-xs font-semibold text-[#286C6A] uppercase tracking-wider mb-2">
@@ -92,7 +92,7 @@ export const SpecialistsSection: React.FC = () => {
                 <div className="pt-4 border-t border-[#286C6A]/10 flex flex-col sm:flex-row gap-2.5">
                   <button
                     onClick={() => openSpecialistProfile(spec.id)}
-                    className="flex-1 py-2.5 px-3 text-xs font-semibold text-[#243333] bg-[#F8F7F2] border border-[#243333]/15 hover:border-[#286C6A] hover:bg-white rounded-lg transition-colors text-center"
+                    className="flex-1 py-2.5 px-3 text-xs font-semibold text-[#243333] bg-[#F8F7F2] border border-[#243333]/15 hover:border-[#286C6A] hover:bg-white rounded-lg text-center"
                   >
                     VIEW PROFILE
                   </button>
@@ -101,7 +101,7 @@ export const SpecialistsSection: React.FC = () => {
                     href={getWhatsAppLink(`Hello Life Reset Pakistan, I would like to book a confidential consultation with ${spec.name}.`)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-1 py-2.5 px-3 text-xs font-semibold text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-lg transition-colors text-center shadow-2xs inline-block"
+                    className="flex-1 py-2.5 px-3 text-xs font-semibold text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-lg text-center shadow-2xs inline-block"
                   >
                     BOOK APPOINTMENT
                   </a>

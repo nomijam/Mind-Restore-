@@ -10,7 +10,7 @@ export const HeritageBar: React.FC = () => {
   };
 
   return (
-    <aside aria-label="Practice Note" className="bg-[#EAF2ED] text-[#243333] border-b border-[#286C6A]/10 text-xs py-2 px-4 transition-all">
+    <aside aria-label="Practice Note" className="bg-[#EAF2ED] text-[#243333] border-b border-[#286C6A]/10 text-xs py-2 px-4 transition-[transform,opacity]">
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <div className="flex items-center gap-2 mx-auto sm:mx-0">
           <span className="w-1.5 h-1.5 rounded-full bg-[#286C6A] inline-block" />
@@ -29,7 +29,7 @@ export const HeritageBar: React.FC = () => {
         <div className="hidden md:flex items-center gap-3 text-[12px] text-[#1C433E]">
           <button
             onClick={() => scrollTo('#services')}
-            className="hover:text-[#1C433E] hover:underline focus:outline-none transition-colors"
+            className="hover:text-[#1C433E] hover:underline focus:outline-none"
           >
             Outpatient Practice & Tele-Mental Health
           </button>

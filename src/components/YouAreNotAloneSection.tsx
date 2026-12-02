@@ -29,7 +29,7 @@ export const YouAreNotAloneSection: React.FC = () => {
             href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to talk to a professional psychologist.')}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2 px-8 py-3.5 text-xs font-semibold tracking-wider text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs hover:shadow transition-all"
+            className="inline-flex items-center justify-center gap-2 px-8 py-3.5 text-xs font-semibold tracking-wider text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs hover:shadow transition-[transform,opacity]"
           >
             <span>TALK TO A PROFESSIONAL</span>
             <ArrowRight className="w-4 h-4 text-[#D8B878]" />

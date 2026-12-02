@@ -125,7 +125,7 @@ export const AppointmentSection: React.FC<AppointmentSectionProps> = ({ onClose,
               href={getWhatsAppLink('Hello Life Reset Pakistan, I would like to book a confidential consultation.')}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-auto min-h-[44px] inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl text-xs font-semibold text-white bg-[#1C433E] hover:bg-[#14322e] transition-colors shadow-2xs whitespace-nowrap"
+              className="w-full sm:w-auto min-h-[44px] inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl text-xs font-semibold text-white bg-[#1C433E] hover:bg-[#14322e] shadow-2xs whitespace-nowrap"
             >
               <span>Book on WhatsApp</span>
               <ArrowRight className="w-3.5 h-3.5 text-[#D8B878]" />
@@ -134,7 +134,7 @@ export const AppointmentSection: React.FC<AppointmentSectionProps> = ({ onClose,
 
           {/* Submission Success State */}
           {submissionResult ? (
-            <div className="text-center py-8 space-y-6 animate-in fade-in duration-200">
+            <div className="text-center py-8 space-y-6 duration-200">
               <div className="w-14 h-14 rounded-full bg-[#EAF2ED] text-[#286C6A] flex items-center justify-center mx-auto">
                 <Check className="w-7 h-7 stroke-[2.5]" />
               </div>
@@ -153,7 +153,7 @@ export const AppointmentSection: React.FC<AppointmentSectionProps> = ({ onClose,
                   href={submissionResult.whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 text-xs font-semibold tracking-wider text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs transition-all"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 text-xs font-semibold tracking-wider text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs transition-[transform,opacity]"
                 >
                   <MessageCircle className="w-4 h-4 text-[#D8B878]" />
                   <span>CONTINUE ON WHATSAPP</span>
@@ -162,7 +162,7 @@ export const AppointmentSection: React.FC<AppointmentSectionProps> = ({ onClose,
                 {onClose ? (
                   <button
                     onClick={onClose}
-                    className="w-full sm:w-auto px-5 py-3 text-xs font-semibold text-[#243333] bg-[#F8F7F2] hover:bg-neutral-200 rounded-xl transition-colors"
+                    className="w-full sm:w-auto px-5 py-3 text-xs font-semibold text-[#243333] bg-[#F8F7F2] hover:bg-neutral-200 rounded-xl"
                   >
                     Close Window
                   </button>
@@ -176,7 +176,7 @@ export const AppointmentSection: React.FC<AppointmentSectionProps> = ({ onClose,
                       setEmail('');
                       setMessage('');
                     }}
-                    className="w-full sm:w-auto px-5 py-3 text-xs font-semibold text-[#243333] bg-[#F8F7F2] hover:bg-neutral-200 rounded-xl transition-colors"
+                    className="w-full sm:w-auto px-5 py-3 text-xs font-semibold text-[#243333] bg-[#F8F7F2] hover:bg-neutral-200 rounded-xl"
                   >
                     Submit Another Request
                   </button>
@@ -403,7 +403,7 @@ export const AppointmentSection: React.FC<AppointmentSectionProps> = ({ onClose,
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 text-xs font-semibold tracking-wider text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs transition-all disabled:opacity-50"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 text-xs font-semibold tracking-wider text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs transition-[transform,opacity] disabled:opacity-50"
                 >
                   {isSubmitting ? (
                     <span>Processing Intake...</span>

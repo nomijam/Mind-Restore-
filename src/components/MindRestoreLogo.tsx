@@ -16,11 +16,13 @@ interface MindRestoreLogoProps {
 export const MindRestoreEmblem: React.FC<{
   className?: string;
   size?: number | string;
+  sizes?: string;
   colorTheme?: 'default' | 'light';
   priority?: boolean;
 }> = ({
   className = 'w-11 h-11',
   size,
+  sizes = '48px',
   colorTheme = 'default',
   priority = false,
 }) => {
@@ -28,10 +30,12 @@ export const MindRestoreEmblem: React.FC<{
 
   return (
     <img
-      src="/images/logo.webp"
+      src="/images/logo-96.webp"
+      srcSet="/images/logo-96.webp 96w, /images/logo-192.webp 192w"
+      sizes={sizes}
       alt="Life Reset Pakistan"
-      width={800}
-      height={800}
+      width={96}
+      height={96}
       decoding="async"
       loading={priority ? 'eager' : undefined}
       fetchPriority={priority ? 'high' : undefined}
@@ -64,6 +68,15 @@ export const MindRestoreLogo: React.FC<MindRestoreLogoProps> = ({
       ? 'w-20 h-20'
       : 'w-12 h-12';
 
+  const emblemSizesAttr =
+    size === 'sm'
+      ? '36px'
+      : size === 'lg'
+      ? '56px'
+      : size === 'xl'
+      ? '80px'
+      : '48px';
+
   const titleSizeClass =
     size === 'sm'
       ? 'text-base'
@@ -86,6 +99,7 @@ export const MindRestoreLogo: React.FC<MindRestoreLogoProps> = ({
     return (
       <MindRestoreEmblem
         className={`${emblemSizeClass} ${className}`}
+        sizes={emblemSizesAttr}
         colorTheme={isLight ? 'light' : 'default'}
         priority={priority}
       />
@@ -99,6 +113,7 @@ export const MindRestoreLogo: React.FC<MindRestoreLogoProps> = ({
         <div className="relative mb-2 transition-transform duration-300 group-hover:scale-105">
           <MindRestoreEmblem
             className={size === 'xl' ? 'w-28 h-28' : size === 'lg' ? 'w-20 h-20' : 'w-14 h-14 sm:w-16 sm:h-16'}
+            sizes={size === 'xl' ? '112px' : size === 'lg' ? '80px' : '64px'}
             colorTheme={isLight ? 'light' : 'default'}
             priority={priority}
           />
@@ -132,6 +147,7 @@ export const MindRestoreLogo: React.FC<MindRestoreLogoProps> = ({
       <div className="shrink-0 relative transition-transform duration-200 group-hover:scale-105">
         <MindRestoreEmblem
           className={emblemSizeClass}
+          sizes={emblemSizesAttr}
           colorTheme={isLight ? 'light' : 'default'}
           priority={priority}
         />

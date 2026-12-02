@@ -2,7 +2,7 @@ import React, { createContext, useContext, useEffect } from 'react';
 import {
   DEFAULT_OG_IMAGE,
   HOME_ROUTE_META,
-} from '../data/seoMetadata';
+} from '../data/seoCore';
 
 export interface SEOHeadProps {
   title?: string;

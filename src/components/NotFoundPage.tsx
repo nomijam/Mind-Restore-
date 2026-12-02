@@ -41,7 +41,7 @@ export const NotFoundPage: React.FC = () => {
         <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
           <Link
             to="/"
-            className="inline-flex items-center gap-2 px-6 py-3.5 text-xs sm:text-sm font-semibold tracking-wide text-white bg-[#1C433E] hover:bg-[#153430] rounded-xl shadow-xs hover:shadow-md transition-all"
+            className="inline-flex items-center gap-2 px-6 py-3.5 text-xs sm:text-sm font-semibold tracking-wide text-white bg-[#1C433E] hover:bg-[#153430] rounded-xl shadow-xs hover:shadow-md transition-[transform,opacity]"
           >
             <Home className="w-4 h-4 text-[#D8B878]" />
             <span>RETURN TO HOMEPAGE</span>
@@ -51,7 +51,7 @@ export const NotFoundPage: React.FC = () => {
             href={getWhatsAppLink('Hello Life Reset Pakistan, I encountered a 404 link and would like to speak with care coordination.')}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-5 py-3.5 text-xs sm:text-sm font-semibold text-[#1C433E] bg-white border border-[#1C433E]/20 hover:bg-[#EAF2ED] rounded-xl transition-all shadow-2xs"
+            className="inline-flex items-center gap-2 px-5 py-3.5 text-xs sm:text-sm font-semibold text-[#1C433E] bg-white border border-[#1C433E]/20 hover:bg-[#EAF2ED] rounded-xl transition-[transform,opacity] shadow-2xs"
           >
             <MessageCircle className="w-4 h-4 text-[#25D366]" />
             <span>WHATSAPP SUPPORT</span>

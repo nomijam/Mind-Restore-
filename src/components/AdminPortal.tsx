@@ -202,14 +202,14 @@ export const AdminPortal: React.FC = () => {
       setBookings(localInquiries);
       if (!supaResult.success) {
         setBookingsError(
-          "Supabase 'appointments' table not found yet. Showing inquiries captured on this browser."
+"Supabase 'appointments' table not found yet. Showing inquiries captured on this browser."
         );
       }
     } else {
       setBookings([]);
       if (!supaResult.success) {
         setBookingsError(
-          "Supabase 'appointments' table has not been created yet. You can create it with the one-click SQL script in the Database tab."
+"Supabase 'appointments' table has not been created yet. You can create it with the one-click SQL script in the Database tab."
         );
       }
     }
@@ -458,7 +458,7 @@ export const AdminPortal: React.FC = () => {
   return (
     <div
       onClick={closeModal}
-      className="fixed inset-0 z-50 overflow-y-auto bg-black/65 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 animate-in fade-in duration-200 cursor-pointer"
+      className="fixed inset-0 z-50 overflow-y-auto bg-black/65 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 duration-200 cursor-pointer"
     >
       <div
         onClick={(e) => e.stopPropagation()}
@@ -492,7 +492,7 @@ export const AdminPortal: React.FC = () => {
           <div className="flex items-center gap-2.5">
             {session && (
               <div className="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-xl bg-white/5 border border-white/10 text-xs">
-                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse will-change-[opacity]" />
                 <span className="text-neutral-200 font-medium">{session.name}</span>
                 <span className="text-[11px] text-neutral-400">({session.email})</span>
               </div>
@@ -502,7 +502,7 @@ export const AdminPortal: React.FC = () => {
               <button
                 type="button"
                 onClick={handleLogout}
-                className="p-2 rounded-xl text-neutral-300 hover:text-white hover:bg-white/10 transition-colors flex items-center gap-1.5 text-xs font-semibold cursor-pointer"
+                className="p-2 rounded-xl text-neutral-300 hover:text-white hover:bg-white/10 flex items-center gap-1.5 text-xs font-semibold cursor-pointer"
                 title="Log out of admin session"
               >
                 <LogOut className="w-4 h-4" />
@@ -513,7 +513,7 @@ export const AdminPortal: React.FC = () => {
             <button
               type="button"
               onClick={closeModal}
-              className="p-2 rounded-xl text-neutral-300 hover:text-white hover:bg-white/10 transition-colors cursor-pointer"
+              className="p-2 rounded-xl text-neutral-300 hover:text-white hover:bg-white/10 cursor-pointer"
               aria-label="Close admin portal"
             >
               <X className="w-5 h-5" />
@@ -529,7 +529,7 @@ export const AdminPortal: React.FC = () => {
             <div className="w-full max-w-md bg-white rounded-3xl p-6 sm:p-8 border border-[#1C433E]/15 shadow-md space-y-6">
               {authLoading ? (
                 <div className="text-center py-12 space-y-3">
-                  <RefreshCw className="w-8 h-8 text-[#286C6A] animate-spin mx-auto" />
+                  <RefreshCw className="w-8 h-8 text-[#286C6A] animate-spin will-change-transform mx-auto" />
                   <p className="text-xs text-[#526363]">Checking administrator credentials...</p>
                 </div>
               ) : slotAvailable ? (
@@ -633,11 +633,11 @@ export const AdminPortal: React.FC = () => {
                     <button
                       type="submit"
                       disabled={isSubmittingAuth}
-                      className="w-full mt-2 py-3 px-4 rounded-xl text-xs font-heading font-bold text-white bg-[#1C433E] hover:bg-[#122e2a] transition-all shadow-xs flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60"
+                      className="w-full mt-2 py-3 px-4 rounded-xl text-xs font-heading font-bold text-white bg-[#1C433E] hover:bg-[#122e2a] transition-[transform,opacity] shadow-xs flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60"
                     >
                       {isSubmittingAuth ? (
                         <>
-                          <RefreshCw className="w-4 h-4 animate-spin" />
+                          <RefreshCw className="w-4 h-4 animate-spin will-change-transform" />
                           <span>Creating & Locking Slot...</span>
                         </>
                       ) : (
@@ -712,11 +712,11 @@ export const AdminPortal: React.FC = () => {
                     <button
                       type="submit"
                       disabled={isSubmittingAuth}
-                      className="w-full mt-2 py-3 px-4 rounded-xl text-xs font-heading font-bold text-white bg-[#1C433E] hover:bg-[#122e2a] transition-all shadow-xs flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60"
+                      className="w-full mt-2 py-3 px-4 rounded-xl text-xs font-heading font-bold text-white bg-[#1C433E] hover:bg-[#122e2a] transition-[transform,opacity] shadow-xs flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60"
                     >
                       {isSubmittingAuth ? (
                         <>
-                          <RefreshCw className="w-4 h-4 animate-spin" />
+                          <RefreshCw className="w-4 h-4 animate-spin will-change-transform" />
                           <span>Verifying...</span>
                         </>
                       ) : (
@@ -742,7 +742,7 @@ export const AdminPortal: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setActiveTab('bookings')}
-                  className={`px-4 py-2.5 text-xs font-heading font-bold rounded-t-xl transition-all border-b-2 flex items-center gap-2 cursor-pointer ${
+                  className={`px-4 py-2.5 text-xs font-heading font-bold rounded-t-xl transition-[transform,opacity] border-b-2 flex items-center gap-2 cursor-pointer ${
                     activeTab === 'bookings'
                       ? 'border-[#1C433E] text-[#1C433E] bg-[#EAF2ED]'
                       : 'border-transparent text-[#526363] hover:text-[#1C433E] hover:bg-neutral-50'
@@ -758,7 +758,7 @@ export const AdminPortal: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setActiveTab('settings')}
-                  className={`px-4 py-2.5 text-xs font-heading font-bold rounded-t-xl transition-all border-b-2 flex items-center gap-2 cursor-pointer ${
+                  className={`px-4 py-2.5 text-xs font-heading font-bold rounded-t-xl transition-[transform,opacity] border-b-2 flex items-center gap-2 cursor-pointer ${
                     activeTab === 'settings'
                       ? 'border-[#1C433E] text-[#1C433E] bg-[#EAF2ED]'
                       : 'border-transparent text-[#526363] hover:text-[#1C433E] hover:bg-neutral-50'
@@ -771,7 +771,7 @@ export const AdminPortal: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setActiveTab('database')}
-                  className={`px-4 py-2.5 text-xs font-heading font-bold rounded-t-xl transition-all border-b-2 flex items-center gap-2 cursor-pointer ${
+                  className={`px-4 py-2.5 text-xs font-heading font-bold rounded-t-xl transition-[transform,opacity] border-b-2 flex items-center gap-2 cursor-pointer ${
                     activeTab === 'database'
                       ? 'border-[#1C433E] text-[#1C433E] bg-[#EAF2ED]'
                       : 'border-transparent text-[#526363] hover:text-[#1C433E] hover:bg-neutral-50'
@@ -793,10 +793,10 @@ export const AdminPortal: React.FC = () => {
                     type="button"
                     onClick={loadBookings}
                     disabled={bookingsLoading}
-                    className="p-2 rounded-xl text-[#286C6A] hover:bg-[#EAF2ED] transition-colors flex items-center gap-1.5 text-xs font-semibold cursor-pointer"
+                    className="p-2 rounded-xl text-[#286C6A] hover:bg-[#EAF2ED] flex items-center gap-1.5 text-xs font-semibold cursor-pointer"
                     title="Reload bookings"
                   >
-                    <RefreshCw className={`w-3.5 h-3.5 ${bookingsLoading ? 'animate-spin' : ''}`} />
+                    <RefreshCw className={`w-3.5 h-3.5 ${bookingsLoading ? 'animate-spin will-change-transform' : ''}`} />
                     <span className="hidden sm:inline">Refresh</span>
                   </button>
 
@@ -804,7 +804,7 @@ export const AdminPortal: React.FC = () => {
                     type="button"
                     onClick={handleExportCsv}
                     disabled={bookings.length === 0}
-                    className="px-3 py-1.5 rounded-xl bg-white border border-[#286C6A]/20 hover:border-[#286C6A] text-[#1C433E] transition-colors flex items-center gap-1.5 text-xs font-semibold cursor-pointer disabled:opacity-50"
+                    className="px-3 py-1.5 rounded-xl bg-white border border-[#286C6A]/20 hover:border-[#286C6A] text-[#1C433E] flex items-center gap-1.5 text-xs font-semibold cursor-pointer disabled:opacity-50"
                   >
                     <Download className="w-3.5 h-3.5 text-[#D8B878]" />
                     <span className="hidden sm:inline">Export CSV</span>
@@ -933,7 +933,7 @@ export const AdminPortal: React.FC = () => {
                   {/* Bookings List Cards */}
                   {bookingsLoading ? (
                     <div className="text-center py-16 bg-white rounded-3xl border border-[#286C6A]/15 space-y-3">
-                      <RefreshCw className="w-8 h-8 text-[#286C6A] animate-spin mx-auto" />
+                      <RefreshCw className="w-8 h-8 text-[#286C6A] animate-spin will-change-transform mx-auto" />
                       <p className="text-xs text-[#526363]">Retrieving inquiries from database...</p>
                     </div>
                   ) : filteredBookings.length === 0 ? (
@@ -969,7 +969,7 @@ export const AdminPortal: React.FC = () => {
                         return (
                           <div
                             key={b.id}
-                            className="bg-white rounded-2xl p-5 border border-[#286C6A]/15 shadow-2xs hover:shadow-sm transition-all space-y-4"
+                            className="bg-white rounded-2xl p-5 border border-[#286C6A]/15 shadow-2xs hover:shadow-sm transition-[transform,opacity] space-y-4"
                           >
                             {/* Card Header */}
                             <div className="flex flex-wrap items-start justify-between gap-3 pb-3 border-b border-[#286C6A]/10">
@@ -1079,7 +1079,7 @@ export const AdminPortal: React.FC = () => {
                                     href={clientWaLink}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#25D366]/15 hover:bg-[#25D366]/25 text-[#112A27] text-xs font-semibold transition-colors"
+                                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#25D366]/15 hover:bg-[#25D366]/25 text-[#112A27] text-xs font-semibold"
                                   >
                                     <MessageCircle className="w-3.5 h-3.5 text-[#25D366]" />
                                     <span>WhatsApp Client</span>
@@ -1089,7 +1089,7 @@ export const AdminPortal: React.FC = () => {
                                 {b.phone && (
                                   <a
                                     href={`tel:${b.phone}`}
-                                    className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-neutral-100 hover:bg-neutral-200 text-[#243333] text-xs font-medium transition-colors"
+                                    className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-neutral-100 hover:bg-neutral-200 text-[#243333] text-xs font-medium"
                                   >
                                     <Phone className="w-3 h-3" />
                                     <span>Call</span>
@@ -1099,7 +1099,7 @@ export const AdminPortal: React.FC = () => {
                                 {b.email && (
                                   <a
                                     href={`mailto:${b.email}?subject=Life Reset Pakistan Appointment Inquiry`}
-                                    className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-neutral-100 hover:bg-neutral-200 text-[#243333] text-xs font-medium transition-colors"
+                                    className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-neutral-100 hover:bg-neutral-200 text-[#243333] text-xs font-medium"
                                   >
                                     <Mail className="w-3 h-3" />
                                     <span>Email</span>
@@ -1110,7 +1110,7 @@ export const AdminPortal: React.FC = () => {
                               <button
                                 type="button"
                                 onClick={() => handleDeleteBooking(b.id)}
-                                className="p-1.5 text-neutral-400 hover:text-red-600 transition-colors rounded-lg cursor-pointer"
+                                className="p-1.5 text-neutral-400 hover:text-red-600 rounded-lg cursor-pointer"
                                 title="Delete booking"
                               >
                                 <Trash2 className="w-4 h-4" />
@@ -1304,7 +1304,7 @@ export const AdminPortal: React.FC = () => {
                       disabled={dbStatus.loading}
                       className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-[#286C6A]/20 hover:border-[#286C6A] text-xs font-semibold text-[#1C433E] cursor-pointer"
                     >
-                      <RefreshCw className={`w-3.5 h-3.5 ${dbStatus.loading ? 'animate-spin' : ''}`} />
+                      <RefreshCw className={`w-3.5 h-3.5 ${dbStatus.loading ? 'animate-spin will-change-transform' : ''}`} />
                       <span>Test Connection</span>
                     </button>
                   </div>
@@ -1322,7 +1322,7 @@ export const AdminPortal: React.FC = () => {
                     <div className="flex items-center justify-between pt-1 border-t border-[#286C6A]/10">
                       <span className="text-[#526363]">Live Table Status:</span>
                       {dbStatus.loading ? (
-                        <span className="text-[#286C6A] font-semibold animate-pulse">Pinging...</span>
+                        <span className="text-[#286C6A] font-semibold animate-pulse will-change-[opacity]">Pinging...</span>
                       ) : dbStatus.tableFound ? (
                         <span className="text-emerald-700 font-bold flex items-center gap-1">
                           <CheckCircle2 className="w-4 h-4 text-emerald-600" />
@@ -1347,7 +1347,7 @@ export const AdminPortal: React.FC = () => {
                         <button
                           type="button"
                           onClick={handleCopySql}
-                          className="inline-flex items-center gap-1 px-3 py-1 bg-[#1C433E] text-white rounded-lg text-xs font-semibold hover:bg-[#122e2a] transition-colors cursor-pointer"
+                          className="inline-flex items-center gap-1 px-3 py-1 bg-[#1C433E] text-white rounded-lg text-xs font-semibold hover:bg-[#122e2a] cursor-pointer"
                         >
                           {copiedSql ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5 text-[#D8B878]" />}
                           <span>{copiedSql ? 'Copied to Clipboard!' : 'Copy SQL Script'}</span>

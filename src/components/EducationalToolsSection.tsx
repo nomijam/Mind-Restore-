@@ -53,14 +53,14 @@ export const EducationalToolsSection: React.FC = () => {
           {EDUCATIONAL_TOOLS.map((tool) => (
             <div
               key={tool.id}
-              className="bg-white rounded-2xl p-7 border border-[#286C6A]/10 shadow-xs hover:border-[#286C6A]/40 transition-all flex flex-col justify-between group"
+              className="bg-white rounded-2xl p-7 border border-[#286C6A]/10 shadow-xs hover:border-[#286C6A]/40 transition-[transform,opacity] flex flex-col justify-between group"
             >
               <div
                 onClick={() => openEducationalTool(tool.id)}
                 className="cursor-pointer"
               >
                 <div className="flex items-center justify-between mb-4">
-                  <div className="w-11 h-11 rounded-xl bg-[#EAF2ED] flex items-center justify-center group-hover:bg-[#d8e6dc] transition-colors">
+                  <div className="w-11 h-11 rounded-xl bg-[#EAF2ED] flex items-center justify-center group-hover:bg-[#d8e6dc]">
                     {getToolIcon(tool.id)}
                   </div>
                   <div className="flex items-center gap-1 text-xs text-[#526363]">
@@ -69,7 +69,7 @@ export const EducationalToolsSection: React.FC = () => {
                   </div>
                 </div>
 
-                <h3 className="text-lg font-heading font-bold text-[#243333] group-hover:text-[#286C6A] transition-colors mb-2">
+                <h3 className="text-lg font-heading font-bold text-[#243333] group-hover:text-[#286C6A] mb-2">
                   {tool.title}
                 </h3>
 
@@ -85,7 +85,7 @@ export const EducationalToolsSection: React.FC = () => {
               <div className="pt-3 border-t border-[#286C6A]/10 flex items-center justify-between">
                 <button
                   onClick={() => openEducationalTool(tool.id)}
-                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#286C6A] hover:text-[#1f5654] transition-colors"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#286C6A] hover:text-[#1f5654]"
                 >
                   <span>Begin Self-Check</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />

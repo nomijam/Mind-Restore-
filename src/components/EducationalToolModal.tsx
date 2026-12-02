@@ -30,7 +30,7 @@ export const EducationalToolModal: React.FC = () => {
   return (
     <div
       onClick={closeModal}
-      className="fixed inset-0 z-50 overflow-y-auto bg-black/60 backdrop-blur-xs flex items-center justify-center p-4 sm:p-6 animate-in fade-in duration-200 cursor-pointer"
+      className="fixed inset-0 z-50 overflow-y-auto bg-black/60 backdrop-blur-xs flex items-center justify-center p-4 sm:p-6 duration-200 cursor-pointer"
     >
       <div
         onClick={(e) => e.stopPropagation()}
@@ -51,7 +51,7 @@ export const EducationalToolModal: React.FC = () => {
           <button
             type="button"
             onClick={closeModal}
-            className="p-2 rounded-full hover:bg-neutral-100 active:bg-neutral-200 text-[#243333] transition-colors focus:outline-none focus:ring-2 focus:ring-[#1C433E] cursor-pointer"
+            className="p-2 rounded-full hover:bg-neutral-100 active:bg-neutral-200 text-[#243333] focus:outline-none focus:ring-2 focus:ring-[#1C433E] cursor-pointer"
             aria-label="Close tool modal"
           >
             <X className="w-5 h-5" />
@@ -87,7 +87,7 @@ export const EducationalToolModal: React.FC = () => {
                         type="button"
                         key={opt.label}
                         onClick={() => handleSelectOption(q.id, opt.score)}
-                        className={`p-2.5 rounded-lg border text-xs font-medium transition-all ${
+                        className={`p-2.5 rounded-lg border text-xs font-medium transition-[transform,opacity] ${
                           answers[q.id] === opt.score
                             ? 'bg-[#286C6A] text-white border-[#286C6A] shadow-xs'
                             : 'bg-white border-[#286C6A]/15 text-[#243333] hover:border-[#286C6A]'
@@ -108,7 +108,7 @@ export const EducationalToolModal: React.FC = () => {
                 <button
                   onClick={() => setIsCalculated(true)}
                   disabled={!isComplete}
-                  className="inline-flex items-center gap-2 px-6 py-3 text-xs font-semibold tracking-wider text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs transition-all disabled:opacity-40"
+                  className="inline-flex items-center gap-2 px-6 py-3 text-xs font-semibold tracking-wider text-white bg-[#286C6A] hover:bg-[#1f5654] rounded-xl shadow-xs transition-[transform,opacity] disabled:opacity-40"
                 >
                   <span>CALCULATE SUMMARY</span>
                   <ArrowRight className="w-4 h-4" />
@@ -117,7 +117,7 @@ export const EducationalToolModal: React.FC = () => {
             </div>
           ) : (
             /* Result View */
-            <div className="space-y-6 animate-in fade-in duration-200">
+            <div className="space-y-6 duration-200">
               <div className="p-6 rounded-2xl bg-[#EAF2ED] border border-[#286C6A]/20 space-y-3">
                 <span className="text-xs font-semibold uppercase tracking-wider text-[#286C6A]">
                   Assessment Outcome: {totalScore} Points

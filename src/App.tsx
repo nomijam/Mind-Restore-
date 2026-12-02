@@ -10,7 +10,6 @@ import { HeritageBar } from './components/HeritageBar';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { TrustSection } from './components/TrustSection';
-import { Footer } from './components/Footer';
 import { SEOHead } from './components/SEOHead';
 import {
   DEFAULT_OG_IMAGE,
@@ -18,9 +17,13 @@ import {
   SITE_URL,
   VERIFIED_ORGANIZATION,
   buildBreadcrumbSchema,
-} from './data/seoMetadata';
+} from './data/seoCore';
 import { WhatsAppFloatingButton } from './components/WhatsAppFloatingButton';
 import { MobileStickyBar } from './components/MobileStickyBar';
+
+const Footer = React.lazy(() =>
+  import('./components/Footer').then((m) => ({ default: m.Footer }))
+);
 
 // Below-the-fold Homepage sections code-split to minimize initial JS & main-thread work
 const YouAreNotAloneSection = React.lazy(() =>
@@ -331,7 +334,9 @@ function AppContent() {
       </main>
 
       {/* Footer */}
-      <Footer />
+      <React.Suspense fallback={<div className="bg-[#1C433E] min-h-[560px]" aria-hidden="true" />}>
+        <Footer />
+      </React.Suspense>
 
       {/* Interactive Modals & Admin Portal (Loaded ONLY when actively opened) */}
       {activeModal && (
