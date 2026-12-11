@@ -116,7 +116,11 @@ export const ServicesSection: React.FC = () => {
                   onClick={() => openServiceDetail(srv.id)}
                   className="inline-flex items-center gap-1 text-xs font-semibold text-[#286C6A] hover:text-[#1f5654]"
                 >
-                  <span>Learn more about this service</span>
+                  <span>
+                    {srv.id === 'overseas-diaspora-counselling'
+                      ? 'online counselling for overseas Pakistanis'
+                      : 'Learn more about this service'}
+                  </span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
                 </button>
 

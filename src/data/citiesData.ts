@@ -14,6 +14,7 @@ export interface CityInfo {
   languages: string[];
   paymentOptions: string[];
   availableSpecialistIds: string[];
+  countrySections?: { country: string; description: string }[];
   faqs: { question: string; answer: string }[];
 }
 
@@ -211,12 +212,12 @@ export const CITIES_DATA: CityInfo[] = [
     slug: 'overseas-worldwide',
     name: 'Overseas Pakistanis (Worldwide)',
     badge: 'Global Diaspora Care · UK, USA, Gulf, Canada & Worldwide',
-    headline: 'Psychological Support for Overseas Pakistanis Worldwide',
+    headline: 'Online Counselling for Overseas Pakistanis',
     subheadline:
       'Therapy in your native language with clinicians who truly understand Pakistani cultural values, family dynamics, and diaspora identity.',
     serviceType: 'Global Telehealth',
     directAnswer:
-      'Online psychological support for overseas Pakistanis provides culturally fluent therapy in English, Urdu, or Punjabi for individuals and couples living in the UK, USA, Gulf, Canada, Australia, and worldwide. Appointments are scheduled across international time zones via video or confidential audio calls, with international card, PayPal, and wire payment options.',
+      'Online counselling for overseas Pakistanis provides culturally fluent therapy in English, Urdu or Punjabi for individuals and couples living in the UK, USA, Gulf, Canada, Australia and worldwide. Appointments are scheduled across international time zones via video or confidential audio calls, with international card, PayPal and wire payment options.',
     description:
       'Living abroad in the United Kingdom, United States, UAE, Saudi Arabia, Canada, or Australia often brings distinct psychological challenges: cultural isolation, diaspora identity conflict, loneliness, long-distance family guilt, and finding a local therapist who truly understands South Asian joint family dynamics and Muslim values. Life Reset Pakistan offers international video appointments tailored to global time zones.',
     localContext:
@@ -229,6 +230,33 @@ export const CITIES_DATA: CityInfo[] = [
     languages: ['English', 'Urdu', 'Punjabi'],
     paymentOptions: ['International Debit/Credit Cards (Stripe)', 'International Wire', 'PayPal / Remittance'],
     availableSpecialistIds: ['dr-farah-kamran', 'tariq-rehman', 'ayesha-malik'],
+    countrySections: [
+      {
+        country: 'United Kingdom',
+        description:
+          'Sessions for clients in the United Kingdom are offered in English, Urdu or Punjabi via video or confidential audio calls. Appointments are scheduled across the UK (GMT) time zone with dedicated early morning and late evening PKT slots. You do not have to explain Pakistani family and cultural context — in-laws, izzat, or joint family expectations — because our psychologists already understand it.'
+      },
+      {
+        country: 'United States',
+        description:
+          'Sessions for clients in the United States are available in English, Urdu or Punjabi via encrypted video or confidential audio consultations. Appointments are scheduled across North American time zones (EST/PST) to fit around your schedule. You do not have to explain Pakistani family and cultural context — in-laws, izzat, or joint family expectations — because our psychologists already understand it.'
+      },
+      {
+        country: 'Gulf — UAE & Saudi Arabia',
+        description:
+          'Clients in the UAE, Saudi Arabia and across the Gulf can attend sessions in English, Urdu or Punjabi by video or confidential audio calls. Appointments are scheduled across the Gulf (GST) time zone with flexible global slots. You do not have to explain Pakistani family and cultural context — in-laws, izzat, or joint family expectations — because our psychologists already understand it.'
+      },
+      {
+        country: 'Canada',
+        description:
+          'Clients across Canada can book sessions in English, Urdu or Punjabi via video or confidential audio consultations. Appointments are scheduled across North American time zones to match your local day or evening hours. You do not have to explain Pakistani family and cultural context — in-laws, izzat, or joint family expectations — because our psychologists already understand it.'
+      },
+      {
+        country: 'Australia',
+        description:
+          'Clients living in Australia can connect in English, Urdu or Punjabi through video or confidential audio calls. Appointments are scheduled across Australian time zones for individuals and couples. You do not have to explain Pakistani family and cultural context — in-laws, izzat, or joint family expectations — because our psychologists already understand it.'
+      }
+    ],
     faqs: [
       {
         question: 'How do time zones work for overseas clients?',

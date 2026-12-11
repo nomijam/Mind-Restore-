@@ -323,6 +323,30 @@ export const CityPage: React.FC<CityPageProps> = ({ city, onBack, onSelectCity }
           </div>
         </section>
 
+        {/* Online Counselling by Country (Overseas page only) */}
+        {city.countrySections && city.countrySections.length > 0 && (
+          <section className="space-y-5">
+            <h2 className="text-2xl sm:text-3xl font-heading font-bold text-[#1C433E]">
+              Online Counselling by Country
+            </h2>
+            <div className="space-y-4">
+              {city.countrySections.map((item) => (
+                <div
+                  key={item.country}
+                  className="bg-white p-6 rounded-2xl border border-[#1C433E]/15 shadow-2xs space-y-2"
+                >
+                  <h3 className="text-base sm:text-lg font-heading font-bold text-[#1C433E]">
+                    {item.country}
+                  </h3>
+                  <p className="text-sm text-[#415352] leading-[1.75]">
+                    {item.description}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
         {/* Formats & Payment Methods */}
         <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="bg-white p-6 rounded-2xl border border-[#1C433E]/10 shadow-2xs space-y-3">
