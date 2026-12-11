@@ -462,6 +462,9 @@ function applyPrerenderedData(
 
   const normalizedRoute =
     routePath.length > 1 && routePath.endsWith('/') ? routePath.slice(0, -1) : routePath || '/';
+  if (normalizedRoute !== '/') {
+    html = html.replace(/\s*<meta\s+name="business-profile-verification"[^>]*>\s*/gi, '\n');
+  }
   html = html.replace(
     /<div\s+id="root"\s*><\/div>/i,
     () => `<div id="root" data-prerendered-path="${escapeHtmlAttr(normalizedRoute)}">${appHtml}</div>`
