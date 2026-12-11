@@ -13,6 +13,7 @@ import {
   Globe,
   ArrowRight,
 } from 'lucide-react';
+import { Link } from '../lib/router';
 import { SERVICES } from '../data/practiceData';
 import { usePractice } from '../context/PracticeContext';
 
@@ -112,17 +113,26 @@ export const ServicesSection: React.FC = () => {
               </div>
 
               <div className="pt-3 border-t border-[#286C6A]/10 flex items-center justify-between">
-                <button
-                  onClick={() => openServiceDetail(srv.id)}
-                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#286C6A] hover:text-[#1f5654]"
-                >
-                  <span>
-                    {srv.id === 'overseas-diaspora-counselling'
-                      ? 'online counselling for overseas Pakistanis'
-                      : 'Learn more about this service'}
-                  </span>
-                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
-                </button>
+                {srv.id === 'overseas-diaspora-counselling' ? (
+                  <Link
+                    to="/city/overseas-pakistanis"
+                    onClick={() => {
+                      if (window.scrollY > 0) window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }}
+                    className="inline-flex items-center gap-1 text-xs font-semibold text-[#286C6A] hover:text-[#1f5654]"
+                  >
+                    <span>online counselling for overseas Pakistanis</span>
+                    <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+                  </Link>
+                ) : (
+                  <button
+                    onClick={() => openServiceDetail(srv.id)}
+                    className="inline-flex items-center gap-1 text-xs font-semibold text-[#286C6A] hover:text-[#1f5654]"
+                  >
+                    <span>Learn more about this service</span>
+                    <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+                  </button>
+                )}
 
                 <a
                   href={getWhatsAppLink(`Hello Life Reset Pakistan, I would like to book a consultation for ${srv.title}.`)}

@@ -309,7 +309,7 @@ export const Footer: React.FC = () => {
               <span>·</span>
               <Link to="/city/multan" className="hover:text-white py-0.5">Multan</Link>
               <span>·</span>
-              <Link to="/city/overseas-worldwide" className="hover:text-white py-0.5">Global Diaspora Tele-Health</Link>
+              <Link to="/city/overseas-pakistanis" className="hover:text-white py-0.5">Global Diaspora Tele-Health</Link>
             </div>
           </div>
         </div>

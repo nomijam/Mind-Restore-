@@ -282,6 +282,13 @@ function staticWellKnownPlugin(rootDir: string): Plugin {
       res.end('');
       return;
     }
+    if (pathname === '/city/overseas-worldwide' || pathname === '/city/overseas-worldwide/') {
+      res.statusCode = 301;
+      res.setHeader('Location', '/city/overseas-pakistanis');
+      res.setHeader('Cache-Control', 'public, max-age=31536000');
+      res.end('');
+      return;
+    }
     const entry = staticRoutes[pathname];
     if (!entry) return next();
     const absPath = path.resolve(rootDir, entry.relPath);

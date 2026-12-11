@@ -73,8 +73,8 @@ export const CITY_HERO_IMAGES: Record<string, HeroImageData> = {
     landmark: 'Tomb of Shah Rukn-e-Alam, Multan',
     description: 'Direct access to senior Lahore-trained clinical psychologists from the privacy of your home in Multan and South Punjab.'
   },
-  'overseas-worldwide': {
-    id: 'overseas-worldwide',
+  'overseas-pakistanis': {
+    id: 'overseas-pakistanis',
     src: '/images/hero_overseas_global_1791725172444.webp',
     mobileSrc: '/images/hero_overseas_global_1791725172444_mobile.webp',
     width: 1280,

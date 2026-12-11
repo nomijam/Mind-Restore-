@@ -293,7 +293,11 @@ function AppContent() {
             />
             <Route path="/condition/:slug" element={<ConditionRouteView />} />
 
-            {/* Clean URLs for 7 Regional City Pages */}
+            {/* Clean URLs for 7 Regional City Pages + Permanent Redirect for Old Overseas Slug */}
+            <Route
+              path="/city/overseas-worldwide"
+              element={<RouteRedirect to="/city/overseas-pakistanis" />}
+            />
             <Route path="/city/:slug" element={<CityRouteView />} />
 
             {/* Dedicated Plans & Pricing Page (Clean URLs, no '#' required) */}

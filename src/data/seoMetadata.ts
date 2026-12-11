@@ -166,7 +166,7 @@ export const CITY_META_BY_SLUG: Record<string, { title: string; description: str
     description:
       'Confidential online counselling in Multan in English and Urdu by video, phone, or WhatsApp text for anxiety, stress, mood, and family wellness support.',
   },
-  'overseas-worldwide': {
+  'overseas-pakistanis': {
     title: 'Online Counselling for Overseas Pakistanis | Life Reset Pakistan',
     description:
       'Online counselling for overseas Pakistanis in English, Urdu or Punjabi — video sessions across UK, USA, Gulf, Canada & Australia time zones. Book confidentially.',

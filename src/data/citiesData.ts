@@ -208,8 +208,8 @@ export const CITIES_DATA: CityInfo[] = [
     ]
   },
   {
-    id: 'overseas-worldwide',
-    slug: 'overseas-worldwide',
+    id: 'overseas-pakistanis',
+    slug: 'overseas-pakistanis',
     name: 'Overseas Pakistanis (Worldwide)',
     badge: 'Global Diaspora Care · UK, USA, Gulf, Canada & Worldwide',
     headline: 'Online Counselling for Overseas Pakistanis',

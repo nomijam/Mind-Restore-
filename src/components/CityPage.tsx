@@ -96,7 +96,7 @@ export const CityPage: React.FC<CityPageProps> = ({ city, onBack, onSelectCity }
               url: canonicalUrl,
               provider: { '@id': VERIFIED_ORGANIZATION['@id'] },
               areaServed: {
-                '@type': city.slug === 'overseas-worldwide' ? 'Place' : 'City',
+                '@type': city.slug === 'overseas-pakistanis' ? 'Place' : 'City',
                 name: city.name,
               },
             },
