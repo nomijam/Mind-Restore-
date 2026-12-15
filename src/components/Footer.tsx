@@ -241,7 +241,7 @@ export const Footer: React.FC = () => {
                 </a>
 
                 <a
-                  href="https://www.facebook.com/profile.php?id=61595140450404"
+                  href="https://www.facebook.com/LifeResetPakistanofficial"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Visit Life Reset Pakistan on Facebook (opens in a new tab)"

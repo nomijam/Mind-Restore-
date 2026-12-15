@@ -14,6 +14,10 @@ export const VERIFIED_ORGANIZATION = {
   email: 'care@liferesetpakistan.com',
   description: VERIFIED_ORG_DESCRIPTION,
   logo: `${SITE_URL}/images/logo.webp`,
+  sameAs: [
+    'https://www.instagram.com/liferesetpakistan/',
+    'https://www.facebook.com/LifeResetPakistanofficial',
+  ],
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'Eden Lane Villas 2, House Number 479, Pine Avenue Road',
