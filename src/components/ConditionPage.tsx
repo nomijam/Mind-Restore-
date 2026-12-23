@@ -263,7 +263,9 @@ export const ConditionPage: React.FC<ConditionPageProps> = ({
                 Session Length
               </span>
               <span className="text-xs sm:text-sm font-bold text-white mt-0.5 block">
-                50 Minutes Private
+                {condition.slug === 'marriage-couple-counselling'
+                  ? '45-60 Minutes Private'
+                  : '50 Minutes Private'}
               </span>
             </div>
             <div className="bg-[#112A27]/75 backdrop-blur-md p-3.5 rounded-xl border border-white/15 shadow-xs">
@@ -353,6 +355,31 @@ export const ConditionPage: React.FC<ConditionPageProps> = ({
             </h2>
             <div className="prose prose-neutral max-w-none text-base text-[#415352] leading-[1.75] space-y-4">
               <p>{condition.fullOverview}</p>
+              {condition.slug === 'marriage-couple-counselling' && (
+                <p>
+                  Couples can join online from anywhere in Pakistan, including{' '}
+                  <Link
+                    to="/city/lahore"
+                    onClick={() => {
+                      if (window.scrollY > 0) window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }}
+                    className="font-semibold text-[#1C433E] underline hover:text-[#286C6A]"
+                  >
+                    marriage counselling in Lahore
+                  </Link>{' '}
+                  and{' '}
+                  <Link
+                    to="/city/karachi"
+                    onClick={() => {
+                      if (window.scrollY > 0) window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }}
+                    className="font-semibold text-[#1C433E] underline hover:text-[#286C6A]"
+                  >
+                    marriage counselling in Karachi
+                  </Link>
+                  .
+                </p>
+              )}
               {condition.culturalContext && (
                 <div className="bg-white p-5 rounded-2xl border border-[#286C6A]/15 mt-4 space-y-2">
                   <span className="text-xs font-bold uppercase tracking-wider text-[#8A5C14] block">

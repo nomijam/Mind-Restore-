@@ -15,6 +15,14 @@ export interface CityInfo {
   paymentOptions: string[];
   availableSpecialistIds: string[];
   countrySections?: { country: string; description: string }[];
+  couplesSection?: {
+    heading: string;
+    beforeLink: string;
+    linkText: string;
+    linkTo: string;
+    afterLink: string;
+    whatsappMessage: string;
+  };
   faqs: { question: string; answer: string }[];
 }
 
@@ -42,6 +50,16 @@ export const CITIES_DATA: CityInfo[] = [
     languages: ['Urdu', 'English', 'Punjabi'],
     paymentOptions: ['Online Bank Transfer (Raast / IBFT)', 'JazzCash', 'EasyPaisa', 'Visa / MasterCard'],
     availableSpecialistIds: ['dr-farah-kamran', 'tariq-rehman', 'ayesha-malik'],
+    couplesSection: {
+      heading: 'Marriage & Couples Counselling in Lahore (Online)',
+      beforeLink:
+        'Life Reset Pakistan provides online marriage and couples counselling for partners across Lahore. There is no in-person clinic; all sessions are conducted privately online through encrypted video or voice calls, so both partners can join together from the same home or log in from separate locations when schedules or circumstances differ. A neutral psychologist facilitates each conversation without taking sides, giving both voices equal respect. Couples commonly seek support for recurring arguments that never reach resolution, rebuilding trust, strengthening everyday communication, and setting healthy joint-family and in-law boundaries within Lahori households. Sessions are available in English, Urdu and Punjabi, making it comfortable to express nuanced feelings in the language you speak at home. Learn more about our approach to ',
+      linkText: 'marriage and couples counselling in Pakistan',
+      linkTo: '/condition/marriage-couple-counselling',
+      afterLink: ', or book an appointment confidentially on WhatsApp.',
+      whatsappMessage:
+        'Hello Life Reset Pakistan, I would like to book an online marriage and couples counselling session from Lahore.'
+    },
     faqs: [
       {
         question: 'How do Lahore residents connect for confidential consultations?',
@@ -80,6 +98,16 @@ export const CITIES_DATA: CityInfo[] = [
     languages: ['Urdu', 'English'],
     paymentOptions: ['Online Bank Transfer (Raast / IBFT)', 'JazzCash', 'EasyPaisa', 'Visa / MasterCard'],
     availableSpecialistIds: ['dr-farah-kamran', 'tariq-rehman', 'ayesha-malik'],
+    couplesSection: {
+      heading: 'Marriage & Couples Counselling in Karachi (Online)',
+      beforeLink:
+        'Married and engaged partners living anywhere in Karachi can access confidential online marriage and couples counselling directly from home. Because every session takes place online via secure video or voice call, there is no travel across the city needed—saving you the strain of commuting through busy Karachi routes. Both partners can sit together in the same home or join separately from two different locations. Sessions are led by a neutral psychologist who does not take sides, creating a calm space to address recurring arguments, rebuild emotional trust, improve honest communication, and work through joint-family and in-law boundaries without outside pressure. Consultations are offered in English and Urdu, with flexible scheduling suited to demanding city routines. To explore how structured support works, read our guide to ',
+      linkText: 'marriage and couples counselling in Pakistan',
+      linkTo: '/condition/marriage-couple-counselling',
+      afterLink: ', or message us on WhatsApp to book.',
+      whatsappMessage:
+        'Hello Life Reset Pakistan, I would like to book an online marriage and couples counselling session from Karachi.'
+    },
     faqs: [
       {
         question: 'Are online video sessions as effective as traditional clinic visits?',

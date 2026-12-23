@@ -323,6 +323,39 @@ export const CityPage: React.FC<CityPageProps> = ({ city, onBack, onSelectCity }
           </div>
         </section>
 
+        {/* Marriage & Couples Counselling (Online) — Lahore & Karachi */}
+        {city.couplesSection && (
+          <section className="bg-white p-6 sm:p-8 rounded-2xl border border-[#1C433E]/15 shadow-2xs space-y-4">
+            <h2 className="text-2xl sm:text-3xl font-heading font-bold text-[#1C433E]">
+              {city.couplesSection.heading}
+            </h2>
+            <p className="text-sm sm:text-base text-[#415352] leading-[1.75]">
+              {city.couplesSection.beforeLink}
+              <Link
+                to={city.couplesSection.linkTo}
+                onClick={() => {
+                  if (window.scrollY > 0) window.scrollTo({ top: 0, behavior: 'smooth' });
+                }}
+                className="font-semibold text-[#1C433E] underline hover:text-[#286C6A]"
+              >
+                {city.couplesSection.linkText}
+              </Link>
+              {city.couplesSection.afterLink}
+            </p>
+            <div className="pt-1">
+              <a
+                href={getWhatsAppLink(city.couplesSection.whatsappMessage)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="min-h-[48px] inline-flex items-center justify-center gap-2 px-5 py-3 text-xs sm:text-sm font-semibold text-white bg-[#1C433E] hover:bg-[#14322e] rounded-xl shadow-xs hover:shadow-md transition-[transform,opacity] active:scale-[0.98] cursor-pointer"
+              >
+                <MessageCircle className="w-4 h-4 text-[#25D366]" />
+                <span>BOOK ON WHATSAPP</span>
+              </a>
+            </div>
+          </section>
+        )}
+
         {/* Online Counselling by Country (Overseas page only) */}
         {city.countrySections && city.countrySections.length > 0 && (
           <section className="space-y-5">

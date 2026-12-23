@@ -116,7 +116,7 @@ export const CONDITION_META_BY_SLUG: Record<string, { title: string; description
   'marriage-couple-counselling': {
     title: 'Marriage Counselling in Pakistan | Life Reset Pakistan',
     description:
-      'Online marriage and couples counselling in English and Urdu to improve communication and resolve conflict across Pakistan and worldwide via video call.',
+      'Online marriage and couples counselling in Pakistan, including Lahore and Karachi. Neutral psychologist, English, Urdu & Punjabi, video or voice. Book on WhatsApp.',
   },
   'family-counselling-therapy': {
     title: 'Family Counselling in Pakistan | Life Reset Pakistan',
@@ -139,12 +139,12 @@ export const CITY_META_BY_SLUG: Record<string, { title: string; description: str
   lahore: {
     title: 'Online Counselling in Lahore | Life Reset Pakistan',
     description:
-      'Confidential online counselling in Lahore in English and Urdu by video, phone, or WhatsApp text. Flexible private scheduling with Life Reset Pakistan.',
+      'Online counselling in Lahore for anxiety, marriage and couples issues, stress and depression. English, Urdu & Punjabi video or voice sessions. Single session Rs. 2,500. Book on WhatsApp.',
   },
   karachi: {
     title: 'Online Counselling in Karachi | Life Reset Pakistan',
     description:
-      'Private online counselling in Karachi in English and Urdu via video, voice call, or WhatsApp text support for anxiety, stress, mood, and relationships.',
+      'Online counselling in Karachi for anxiety, marriage and couples issues, stress and depression. English & Urdu video or voice sessions from home. Single session Rs. 2,500. Book on WhatsApp.',
   },
   'islamabad-rawalpindi': {
     title: 'Islamabad & Rawalpindi Counselling | Life Reset Pakistan',

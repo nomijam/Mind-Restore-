@@ -1436,7 +1436,7 @@ export const CONDITIONS_DATA: ConditionItem[] = [
     iconName: 'Heart',
     relatedServiceId: 'couples-counselling',
     badge: 'Neutral, Compassionate Marital Care',
-    directAnswer: 'Marriage and couple counselling helps partners resolve recurring arguments, rebuild emotional trust, and set healthy joint-family boundaries through Emotionally Focused Therapy and Gottman-informed methods. Conducted in neutral 50-minute online sessions in English, Urdu, or Punjabi, both partners can join from the same location or separate cities.',
+    directAnswer: 'Marriage and couple counselling helps partners resolve recurring arguments, rebuild emotional trust, and set healthy joint-family boundaries through Emotionally Focused Therapy and Gottman-informed methods. Conducted in neutral 45-60 minute online sessions in English, Urdu, or Punjabi, both partners can join from the same location or separate cities.',
     relatedConditionSlugs: ['family-counselling-therapy', 'relationship-breakup'],
     gentleGuidance: 'A struggling marriage is not necessarily a broken one. When both partners have a safe, neutral space to hear and be heard, profound healing is possible.',
     signs: [
