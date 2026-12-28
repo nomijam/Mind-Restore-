@@ -316,7 +316,12 @@ export const Footer: React.FC = () => {
 
         {/* Footer Bottom Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#E2ECE7]">
-          <p>© {new Date().getFullYear()} {settings.organizationName}. All rights reserved.</p>
+          <div className="space-y-1.5 text-center sm:text-left">
+            <p className="leading-relaxed">
+              Life Reset Pakistan is operated by NOMAN MIND RESET PAKISTAN (SMC-PRIVATE) LIMITED (CUIN 0374100), Pakistan.
+            </p>
+            <p>© {new Date().getFullYear()} {settings.organizationName}. All rights reserved.</p>
+          </div>
 
           <div className="flex items-center gap-4 flex-wrap">
             <span className="text-[11px]">Strict Outpatient Clinical Standards</span>
